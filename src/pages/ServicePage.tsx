@@ -375,6 +375,21 @@ export const ServicePage: React.FC = () => {
       </section>
 
       {service.slug === 'conserto-container-reefer' && (
+        <section className="max-w-7xl mx-auto px-4 my-8" aria-labelledby="dados-chamado-reefer">
+          <div className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-8">
+            <h2 id="dados-chamado-reefer" className="text-xl sm:text-2xl font-black mb-3 text-[#051726]">O que informar ao abrir um chamado de contêiner reefer em Penha</h2>
+            <p className="mb-3 text-slate-700">Se o contêiner apresentar alarme ou desvio de temperatura, avise também o responsável pela carga e siga o protocolo da sua operação. Estes dados ajudam a equipe a planejar a avaliação:</p>
+            <ul className="list-disc pl-5 space-y-2 text-slate-700">
+              <li>Identificação da unidade, marca e modelo do equipamento, se conhecidos.</li>
+              <li>Código exato do alarme, horário em que apareceu e temperaturas programada e indicada no painel, se disponíveis.</li>
+              <li>Endereço ou terminal, regras de acesso e contato do responsável pela liberação.</li>
+            </ul>
+            <p className="mt-3 text-slate-700">Não altere a temperatura programada nem abra o painel elétrico para investigar. A leitura do painel ajuda na triagem, mas não substitui a medição e os procedimentos de segurança da carga.</p>
+          </div>
+        </section>
+      )}
+
+      {service.slug === 'conserto-container-reefer' && (
         <section className="max-w-7xl mx-auto px-4 my-8" aria-labelledby="historia-transporte-link"><h2 id="historia-transporte-link" className="text-xl font-black mb-2">Leitura relacionada</h2><p><Link to="/blog/historia-do-transporte-refrigerado" className="font-bold underline text-[#0E537B]">Do vagão com gelo ao contêiner reefer: história do transporte refrigerado</Link></p></section>
       )}
 
