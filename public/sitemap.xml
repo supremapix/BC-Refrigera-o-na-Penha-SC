@@ -419,4 +419,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.bcrefrigeracaosc.com.br/blog/historia-do-transporte-refrigerado</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bcrefrigeracaosc.com.br/blog/geladeira-nao-gela-penha-sc-o-que-fazer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bcrefrigeracaosc.com.br/blog/manutencao-preventiva-camara-frigorifica-penha-sc</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

@@ -22,6 +22,7 @@ import { MaquinaSorvetePage } from './pages/MaquinaSorvetePage';
 import { ChopeirasPage } from './pages/ChopeirasPage';
 import { SistemaRakPage } from './pages/SistemaRakPage';
 import { HistoriaTransporteRefrigerado } from './pages/HistoriaTransporteRefrigerado';
+import { BlogGeladeiraNaoGelaPage, BlogManutencaoCamaraPage } from './pages/BlogRefrigeracaoPenha';
 import { FloatingUtilities } from './components/FloatingUtilities';
 
 // Simple helper to scroll to top on every navigation transition
@@ -60,6 +61,8 @@ export function AppContent() {
               <Route path="/blog/lava-e-seca-penha-sc-guia-completo" element={<BlogLavaESecaPage />} />
               
               <Route path="/blog/historia-do-transporte-refrigerado" element={<HistoriaTransporteRefrigerado />} />
+              <Route path="/blog/geladeira-nao-gela-penha-sc-o-que-fazer" element={<BlogGeladeiraNaoGelaPage />} />
+              <Route path="/blog/manutencao-preventiva-camara-frigorifica-penha-sc" element={<BlogManutencaoCamaraPage />} />
               {/* Refrigeração Comercial e Industrial Routes */}
               <Route path="/maquina-de-gelo-comercial-industrial" element={<MaquinaGeloPage />} />
               <Route path="/maquina-de-gelo-comercial-industrial/" element={<MaquinaGeloPage />} />
