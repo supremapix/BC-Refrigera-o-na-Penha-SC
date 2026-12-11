@@ -9,7 +9,7 @@ interface Section { id: string; heading: string; paragraphs: string[]; list?: st
 interface ArticleData {
   path: string; title: string; description: string; imagePath: string; imageAlt: string;
   eyebrow: string; h1: string; lead: string; intro: string; sections: Section[]; faqs: Faq[];
-  related: { to: string; label: string }[]; waText: string;
+  related: { to: string; label: string }[]; waText: string; date?: string;
 }
 
 function ArticlePage({ data }: { data: ArticleData }) {
@@ -17,7 +17,7 @@ function ArticlePage({ data }: { data: ArticleData }) {
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.title,
       description: data.description, image: site + data.imagePath,
-      datePublished: '2026-12-09', dateModified: '2026-12-09',
+      datePublished: data.date ?? '2026-12-09', dateModified: data.date ?? '2026-12-09',
       mainEntityOfPage: site + data.path, inLanguage: 'pt-BR',
       author: { '@type': 'Organization', name: 'BC Refrigeração', url: site },
       publisher: { '@type': 'Organization', name: 'BC Refrigeração', logo: { '@type': 'ImageObject', url: site + '/bc-logo.png' } },
@@ -370,3 +370,142 @@ const reefer: ArticleData = {
 
 export function BlogArCondicionadoPenhaPage() { return <ArticlePage data={arCondicionado} />; }
 export function BlogContainerReeferAlarmePage() { return <ArticlePage data={reefer} />; }
+
+const lavaSecaNaoSeca: ArticleData = {
+  path: '/blog/lava-e-seca-nao-seca-nao-centrifuga-penha-sc',
+  title: 'Lava e seca não seca ou não centrifuga em Penha SC: causas e o que fazer',
+  description: 'Lava e seca lava, mas não seca, não centrifuga, para no meio ou deixa a roupa encharcada em Penha? Veja causas, verificações seguras e quando chamar a BC Refrigeração.',
+  imagePath: '/lava-e-seca-nao-seca-penha.svg',
+  imageAlt: 'Técnico examinando uma lava e seca frontal aberta em lavanderia residencial em Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Lava e seca • Penha — SC',
+  h1: 'Lava e seca não seca ou não centrifuga em Penha',
+  lead: 'Outras pessoas pesquisaram por lava e seca que não seca, roupa saindo encharcada, máquina que não centrifuga e conserto de lava e seca em Penha. Este guia separa ajuste de uso de defeito.',
+  intro: 'A lava e seca concentra duas funções em um único tambor, por isso um sintoma aparentemente simples — a roupa sai molhada depois do ciclo completo — pode nascer na lavagem, na drenagem, na centrifugação ou na secagem propriamente dita. Em Penha, onde a umidade do litoral já dificulta secar roupa no varal em dias de chuva e maresia, a máquina parada pesa ainda mais na rotina de casas, pousadas e comércios. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, trabalha com conserto de lava e seca, incluindo atendimento a equipamentos LG e Samsung conforme as páginas do site. Este guia mostra as verificações seguras, os sinais de defeito em bomba, resistência, sensor, placa, motor e borracha da porta, e como preparar as informações para um orçamento preciso, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'roupa-encharcada',
+      heading: 'Roupa encharcada: primeiro descubra em que etapa a máquina falha',
+      paragraphs: [
+        'Observe um ciclo com atenção e anote onde ele desvia do normal: a máquina enche e lava, mas não drena a água? Drena, mas não centrifuga ou centrifuga devagar, com a roupa ainda pesada de água? Centrifuga bem, mas a etapa de secagem termina com a roupa apenas morna e úmida? Ou ela para no meio, mostra código de erro no painel, faz barulho novo ou desarma o disjuntor? Cada resposta aponta para um conjunto diferente de causas, e essa observação, enviada junto com fotos do painel, economiza tempo de diagnóstico.',
+        'Antes de concluir que é defeito, confira o uso: excesso de roupa é a causa mais comum de secagem ruim, porque a capacidade de secagem da lava e seca costuma ser menor que a de lavagem indicada na etiqueta, e o tambor cheio impede a circulação do ar quente entre as peças. Misturar tecidos muito diferentes, como jeans e toalhas com peças leves, também desequilibra a centrifugação e a secagem. Verifique ainda se o programa escolhido realmente inclui secagem, se o nível de secagem não ficou no mínimo, se a torneira de entrada está aberta e se a mangueira de drenagem não está dobrada, esmagada atrás da máquina ou instalada fora do que o manual recomenda.',
+      ],
+      list: [
+        'Carga dentro da capacidade de secagem, não só da de lavagem',
+        'Programa com secagem ativada e nível adequado ao tecido',
+        'Mangueira de drenagem livre, sem dobra ou esmagamento',
+        'Filtro de fiapos e tampa do filtro da bomba limpos, conforme o manual',
+        'Código de erro, barulho novo ou etapa em que a máquina para anotados',
+      ],
+    },
+    {
+      id: 'nao-centrifuga',
+      heading: 'Não centrifuga, treme demais ou para com água dentro',
+      paragraphs: [
+        'Quando a máquina não centrifuga, as suspeitas mais frequentes são drenagem incompleta, desequilíbrio da carga, defeito na bomba de drenagem, no sensor de nível, na trava da porta, no motor ou na placa eletrônica. Se restou água visível no tambor, a centrifugação pode ser bloqueada pela própria lógica de segurança do equipamento, e insistir em novos ciclos sem corrigir a drenagem não resolve. Filtro da bomba entupido com moedas, botões e fiapos é uma causa clássica — a limpeza indicada no manual, com a máquina desligada da tomada e preparo para a água que vai escorrer, pode ser feita pelo usuário com cuidado; se houver vazamento, cheiro de queimado ou código de erro persistente, interrompa o uso e chame o técnico.',
+        'Trepidação excessiva, máquina andando pelo piso ou batidas fortes durante a centrifugação pedem atenção imediata: pés desnivelados, amortecedores e molas desgastados, rolamentos com folga ou carga mal distribuída estão entre as possibilidades. Continuar usando assim pode danificar o tanque, a borracha da porta e a placa. Da mesma forma, vazamento pela porta, borracha rasgada ou com mofo profundo, água embaixo da máquina e disjuntor desarmando são sinais para desligar da tomada, fechar a torneira de entrada e pedir avaliação, em vez de tentar reparos internos sem instrumentos.',
+      ],
+    },
+    {
+      id: 'nao-seca',
+      heading: 'Centrifuga bem, mas não seca: resistência, sensor e circulação de ar',
+      paragraphs: [
+        'Se a roupa sai bem centrifugada, mas a secagem não acontece ou termina úmida, o problema pode estar no sistema de aquecimento e circulação do ar quente: resistência de secagem, termostatos e sensores de temperatura, ventilador do duto, duto obstruído por fiapos ou placa que não comanda a etapa. Fiapos acumulados no duto são especialmente importantes em máquinas que secam com frequência, como em pousadas e casas de temporada no Gravatá, no Praia Alegre, no Armação e nos demais bairros de Penha: além de prejudicar a secagem, o acúmulo sobre superfícies quentes é um risco que não deve ser ignorado.',
+        'Também vale separar defeito de expectativa: tecidos grossos, carga cheia e programa curto de secagem naturalmente deixam alguma umidade, e abrir a porta no meio da etapa interrompe o processo. Se, com carga reduzida e programa completo, a roupa continuar saindo fria e úmida, ou se a máquina mostrar erro, fizer cheiro de queimado ou aquecer demais a ponto de desarmar proteções, é hora de diagnóstico técnico com medições de resistência, sensores e comandos da placa, em vez de trocar peças por tentativa.',
+      ],
+    },
+    {
+      id: 'chamar-lava-seca',
+      heading: 'Quando chamar a BC Refrigeração em Penha e região',
+      paragraphs: [
+        'Chame um técnico se a lava e seca não drenar, não centrifugar, não secar mesmo com carga reduzida, vazar, tremer demais, mostrar código de erro recorrente ou desarmar o disjuntor. Para agilizar, envie pelo WhatsApp (47) 3305-9452 a marca e o modelo, foto da etiqueta do equipamento, o código de erro exatamente como aparece no painel, em que etapa o ciclo falha e o bairro ou a cidade. O atendimento parte da sede no Centro de Penha e alcança bairros da cidade e cidades da região listadas no site, como Balneário Piçarras, Navegantes, Itajaí e Barra Velha, conforme disponibilidade confirmada no contato. Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Lava e seca lava, mas a roupa sai encharcada. Qual é a causa?', answer: 'Pode ser drenagem incompleta, filtro da bomba entupido, carga desequilibrada, defeito na bomba, no sensor de nível, na trava da porta, no motor ou na placa. Observar se restou água no tambor e em que etapa o ciclo para ajuda a separar as causas antes do diagnóstico técnico.' },
+    { question: 'Por que a lava e seca não seca direito mesmo funcionando?', answer: 'Excesso de roupa é a causa mais comum, porque a capacidade de secagem costuma ser menor que a de lavagem. Programa sem secagem, nível mínimo, tecidos muito misturados e duto com fiapos também prejudicam. Com carga reduzida e programa completo, se continuar úmida e fria, pode haver defeito em resistência, sensor, ventilador ou placa.' },
+    { question: 'Posso limpar o filtro da bomba em casa?', answer: 'A limpeza indicada no manual do fabricante, com a máquina desligada da tomada e preparo para a água que escorre, costuma ser tarefa do usuário. Se houver vazamento, código de erro persistente, cheiro de queimado ou dificuldade para abrir a tampa do filtro, pare e chame o técnico.' },
+    { question: 'Vocês consertam lava e seca LG e Samsung em Penha?', answer: 'O site da BC Refrigeração tem páginas de assistência para lava e seca LG e Samsung em Penha, além do conserto de lava e seca em geral. Envie marca, modelo e sintoma pelo WhatsApp (47) 3305-9452 para confirmar o atendimento ao seu equipamento.' },
+    { question: 'O que informar ao pedir orçamento de conserto?', answer: 'Marca e modelo, foto da etiqueta, código de erro do painel, etapa em que o ciclo falha, se há água no tambor, vazamento ou trepidação, e o bairro ou cidade. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/conserto-lava-e-seca-penha-sc', label: 'Conserto de lava e seca em Penha — página do serviço' },
+    { to: '/assistencia-lava-e-seca-lg-penha', label: 'Assistência lava e seca LG em Penha' },
+    { to: '/assistencia-lava-e-seca-samsung-penha', label: 'Assistência lava e seca Samsung em Penha' },
+    { to: '/blog/lava-e-seca-penha-sc-guia-completo', label: 'Guia completo de lava e seca em Penha' },
+    { to: '/refrigeracao/penha/praia-alegre', label: 'Refrigeração no Praia Alegre, em Penha' },
+  ],
+  date: '2026-12-11',
+  waText: 'Olá! Minha lava e seca não está secando/centrifugando e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+const maquinaGelo: ArticleData = {
+  path: '/blog/maquina-de-gelo-comercios-penha-sc-temporada',
+  title: 'Máquina de gelo para comércios em Penha SC: preparo para a temporada',
+  description: 'Bar, restaurante, pousada ou mercado em Penha: como preparar a máquina de gelo para a temporada, sinais de defeito, higiene da água e quando chamar a BC Refrigeração.',
+  imagePath: '/maquina-de-gelo-comercios-penha.svg',
+  imageAlt: 'Técnico inspecionando uma máquina de gelo comercial cheia de cubos em bar de praia em Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração comercial • Penha — SC',
+  h1: 'Máquina de gelo para comércios em Penha na temporada',
+  lead: 'Outras pessoas pesquisaram por máquina de gelo comercial, gelo para bar e restaurante e conserto de máquina de gelo em Penha. Na temporada, gelo que falta vira venda que não acontece.',
+  intro: 'Em Penha e nas praias da região, a temporada muda o ritmo de bares, restaurantes, quiosques, pousadas, mercados e distribuidoras de bebidas: o consumo de gelo cresce justamente nos dias mais quentes, quando qualquer equipamento de refrigeração trabalha no limite. A máquina de gelo comercial ou industrial precisa chegar a esse período limpa, com a parte de água em ordem e produzindo no ritmo que a operação espera — e não descobrir o defeito no primeiro fim de semana cheio, no Gravatá, no Praia Alegre, no Armação ou no Centro. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, trabalha com máquinas de gelo e refrigeração comercial e industrial. Este guia mostra o preparo antes da temporada, os sinais de defeito mais comuns e o que informar ao pedir atendimento, sem inventar preços, prazos ou capacidade de produção para o seu equipamento.',
+  sections: [
+    {
+      id: 'antes-temporada',
+      heading: 'Antes da temporada: limpeza, água e teste de produção',
+      paragraphs: [
+        'O preparo começa pela higiene: gelo é alimento, e a máquina que ficou semanas com uso reduzido acumula limo, odores e depósitos minerais no circuito de água, no reservatório e nas superfícies que formam e armazenam os cubos. A limpeza e a sanitização devem seguir o manual do fabricante e os produtos adequados para contato com alimentos, com atenção a filtro de água, mangueiras e ao dreno, que precisa escoar livremente para não deixar água parada. Se a equipe não tem rotina definida para isso, a visita técnica antes da temporada organiza o procedimento e já inspeciona o conjunto.',
+        'Depois da limpeza, teste a produção com antecedência, em dia normal de operação, e não na véspera do feriado: observe se os cubos saem formados por completo, se o ciclo de produção e desprendimento acontece sem travar, se o reservatório enche no ritmo esperado e se a máquina desliga e religa corretamente quando o depósito está cheio. Anote qualquer mudança em relação ao comportamento conhecido do equipamento — cubo fino, oco, esbranquiçado demais, produção lenta ou gelo derretendo rápido no reservatório são informações valiosas para o técnico e muito mais fáceis de resolver com o comércio ainda em ritmo baixo.',
+      ],
+      list: [
+        'Limpeza e sanitização do circuito de água conforme o manual',
+        'Filtro de água, mangueiras e dreno conferidos e livres',
+        'Teste de produção com antecedência, fora do pico',
+        'Cubos formados, ciclo completo sem travar e reservatório enchendo',
+        'Mudanças de produção, ruído ou qualidade do cubo anotadas',
+      ],
+    },
+    {
+      id: 'sinais-defeito-gelo',
+      heading: 'Sinais de defeito: produção lenta, cubo ruim, vazamento e parada',
+      paragraphs: [
+        'Produção que cai aos poucos costuma acompanhar sujeira e incrustação no circuito de água, filtro vencido, condensador sujo — agravado por maresia, poeira e gordura de cozinha — ou perda de eficiência do sistema frigorífico. Cubos pequenos, ocos ou que se desfazem podem indicar falta de água no ciclo, problema na distribuição de água sobre a placa formadora, válvula ou bomba com defeito, ou temperatura de trabalho inadequada. Já a máquina que para de vez, desarma o disjuntor, vaza água para fora do reservatório ou faz ruído novo nos ventiladores e no compressor pede atendimento corretivo, sem insistir em religar repetidas vezes.',
+        'Também merece atenção o gelo que produz normalmente, mas derrete rápido demais no depósito: vedação da tampa ou da porta comprometida, reservatório exposto ao calor da cozinha, abertura constante em horário de pico e sensor de nível com defeito estão entre as possibilidades. Em todos esses casos, o diagnóstico correto combina inspeção do circuito de água, medições elétricas e avaliação do sistema frigorífico, em vez de trocar peças por tentativa. Enquanto aguarda o técnico, mantenha o gelo já produzido protegido, evite usar gelo de procedência duvidosa para consumo e registre há quanto tempo o sintoma começou e como a produção mudou.',
+      ],
+    },
+    {
+      id: 'operacao-temporada',
+      heading: 'Durante a temporada: uso que protege o equipamento',
+      paragraphs: [
+        'Na operação diária, alguns cuidados simples sustentam a produção: usar a pá própria para gelo, nunca copos ou as mãos, manter a tampa ou porta do reservatório fechada entre os usos, não armazenar garrafas, alimentos ou outros itens dentro do depósito de gelo e manter o entorno da máquina livre para ventilação, sem caixas encostadas nas grades. A qualidade da água de entrada influencia diretamente a incrustação e o sabor do gelo, por isso o filtro deve ser acompanhado conforme a recomendação do fabricante e o consumo real do comércio.',
+        'Se o comércio percebe que, mesmo com a máquina saudável, o gelo não acompanha a demanda dos dias de pico, o caminho é avaliar com a equipe técnica se o equipamento atual atende à operação ou se é caso de reorganizar estoque, horários de produção e apoio de câmara fria ou freezer — decisão que depende do volume real de cada bar, restaurante, pousada ou mercado, e não de promessas genéricas. A BC Refrigeração confirma disponibilidade e condições diretamente para cada equipamento e endereço, a partir da sede em Penha, atendendo também Balneário Piçarras, Navegantes, Itajaí, Barra Velha e outras cidades da região listadas no site.',
+      ],
+    },
+    {
+      id: 'chamar-maquina-gelo',
+      heading: 'Quando chamar a BC Refrigeração',
+      paragraphs: [
+        'Chame um técnico se a máquina de gelo produzir pouco ou nada, formar cubos defeituosos, vazar, travar o ciclo, desarmar o disjuntor ou apresentar ruído e cheiro anormais — de preferência antes do pico da temporada, quando a agenda de todos os comércios da região aperta. Para agilizar, envie pelo WhatsApp (47) 3305-9452 a marca e o modelo, foto da etiqueta e do gelo produzido, o sintoma observado, há quanto tempo ele começou e o bairro ou a cidade do comércio. O horário publicado no site é de segunda a sexta, das 08:00 às 18:00, e sábado, das 08:00 às 12:00, com emergências pelo WhatsApp.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Máquina de gelo produzindo pouco: qual é a causa mais comum?', answer: 'Sujeira e incrustação no circuito de água, filtro vencido, condensador sujo e perda de eficiência do sistema frigorífico estão entre as causas frequentes. O diagnóstico combina inspeção da parte de água, medições elétricas e avaliação do circuito frigorífico.' },
+    { question: 'Preciso limpar a máquina de gelo antes da temporada?', answer: 'Sim. Gelo é alimento, e o circuito de água acumula limo, odores e depósitos minerais, principalmente após período de uso reduzido. A limpeza e a sanitização devem seguir o manual do fabricante, com atenção a filtro, mangueiras e dreno.' },
+    { question: 'Cubos ocos, finos ou esbranquiçados indicam defeito?', answer: 'Podem indicar falta de água no ciclo, distribuição irregular sobre a placa formadora, válvula ou bomba com problema, incrustação ou temperatura de trabalho inadequada. Fotografar o gelo produzido ajuda muito a triagem técnica.' },
+    { question: 'Vocês atendem máquina de gelo fora de Penha?', answer: 'Sim, o atendimento parte da sede no Centro de Penha e alcança Balneário Piçarras, Navegantes, Itajaí, Barra Velha e outras cidades da região listadas no site. Confirme a disponibilidade para o seu comércio pelo WhatsApp (47) 3305-9452.' },
+    { question: 'O que informar ao pedir atendimento para máquina de gelo?', answer: 'Marca e modelo, foto da etiqueta e do gelo, sintoma observado, há quanto tempo começou, tipo de comércio e bairro ou cidade. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/maquina-de-gelo-comercial-industrial', label: 'Máquina de gelo comercial e industrial — página do serviço' },
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica para comércios' },
+    { to: '/chopeiras', label: 'Chopeiras em Penha e região' },
+    { to: '/refrigeracao/barra-velha', label: 'Refrigeração em Barra Velha' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica' },
+  ],
+  date: '2026-12-11',
+  waText: 'Olá! Preciso de ajuda com máquina de gelo do meu comércio e li o guia no site da BC Refrigeração. Podem me passar um orçamento?',
+};
+
+export function BlogLavaSecaNaoSecaPage() { return <ArticlePage data={lavaSecaNaoSeca} />; }
+export function BlogMaquinaGeloComerciosPage() { return <ArticlePage data={maquinaGelo} />; }

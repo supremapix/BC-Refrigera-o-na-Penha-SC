@@ -19,6 +19,8 @@ for (const route of [...allRoutesConfigs, {path:'/404'}]) {
  fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,html);
 }
 const base='https://www.bcrefrigeracaosc.com.br';
-fs.writeFileSync(path.join(dist,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+allRoutesConfigs.map(r=>`<url><loc>${base}${r.path}</loc></url>`).join('')+'</urlset>');
-fs.writeFileSync(path.join(dist,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
+const lastmod=new Date().toISOString().slice(0,10);
+fs.writeFileSync(path.join(dist,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+allRoutesConfigs.map(r=>`<url><loc>${base}${r.path==='/'?'/':r.path}</loc><lastmod>${lastmod}</lastmod><changefreq>${r.changefreq}</changefreq><priority>${r.priority.toFixed(1)}</priority></url>`).join('\n')+'\n</urlset>\n');
+const aiCrawlers=['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-User','PerplexityBot','Perplexity-User','Google-Extended','Applebot-Extended','CCBot','Bytespider','meta-externalagent','Amazonbot'];
+fs.writeFileSync(path.join(dist,'robots.txt'),`User-agent: *\nAllow: /\n\n${aiCrawlers.map(c=>`User-agent: ${c}\nAllow: /`).join('\n\n')}\n\nSitemap: ${base}/sitemap.xml\n`);
 console.log(`Rendered ${allRoutesConfigs.length} pages with content, metadata and structured data.`);
