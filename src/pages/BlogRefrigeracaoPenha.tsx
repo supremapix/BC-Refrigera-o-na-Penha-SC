@@ -9,14 +9,14 @@ interface Section { id: string; heading: string; paragraphs: string[]; list?: st
 interface ArticleData {
   path: string; title: string; description: string; imagePath: string; imageAlt: string;
   eyebrow: string; h1: string; lead: string; intro: string; sections: Section[]; faqs: Faq[];
-  related: { to: string; label: string }[]; waText: string; date?: string;
+  related: { to: string; label: string }[]; waText: string; date?: string; ogImagePath?: string;
 }
 
 function ArticlePage({ data }: { data: ArticleData }) {
   const schema = [
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.title,
-      description: data.description, image: site + data.imagePath,
+      description: data.description, image: site + (data.ogImagePath ?? '/og-bc-refrigeracao.jpg'),
       datePublished: data.date ?? '2026-12-09', dateModified: data.date ?? '2026-12-09',
       mainEntityOfPage: site + data.path, inLanguage: 'pt-BR',
       author: { '@type': 'Organization', name: 'BC Refrigeração', url: site },
@@ -37,7 +37,7 @@ function ArticlePage({ data }: { data: ArticleData }) {
   const waUrl = `https://wa.me/554733059452?text=${encodeURIComponent(data.waText)}`;
   return (
     <>
-      <EnhancedSEO title={data.title} description={data.description} canonicalPath={data.path} ogImage={site + data.imagePath} ogType="article" schema={schema} />
+      <EnhancedSEO title={data.title} description={data.description} canonicalPath={data.path} ogImage={site + (data.ogImagePath ?? '/og-bc-refrigeracao.jpg')} ogType="article" schema={schema} />
       <header className="bg-[#051726] text-white px-4 py-12 sm:py-16">
         <div className="max-w-4xl mx-auto space-y-4">
           <nav aria-label="Localização nesta página" className="text-sm text-cyan-200"><Link to="/" className="underline">Início</Link> / <span aria-current="page">{data.h1}</span></nav>
@@ -509,3 +509,146 @@ const maquinaGelo: ArticleData = {
 
 export function BlogLavaSecaNaoSecaPage() { return <ArticlePage data={lavaSecaNaoSeca} />; }
 export function BlogMaquinaGeloComerciosPage() { return <ArticlePage data={maquinaGelo} />; }
+
+const geladeiraComercial: ArticleData = {
+  path: '/blog/geladeira-comercial-expositor-mercados-penha-sc',
+  title: 'Geladeira comercial e expositor para mercados em Penha SC: conserto e manutenção',
+  description: 'Expositor de bebidas, geladeira comercial ou balcão refrigerado perdendo temperatura em Penha? Guia de conserto, manutenção e sinais de alerta para mercados e comércios.',
+  imagePath: '/geladeira-comercial-expositor-penha.svg',
+  ogImagePath: '/og-geladeira-comercial-expositor-penha.jpg',
+  imageAlt: 'Técnico medindo a temperatura de um expositor refrigerado de laticínios em mercado de Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração comercial • Penha — SC',
+  h1: 'Geladeira comercial e expositor para mercados em Penha',
+  lead: 'Outras pessoas pesquisaram por conserto de geladeira comercial, expositor de bebidas que não gela e manutenção de balcão refrigerado em Penha. Este guia reúne o que observar antes de perder mercadoria.',
+  intro: 'Em mercados, mercearias, padarias, açougues, peixarias, conveniências e pousadas de Penha, a geladeira comercial e o expositor refrigerado trabalham o dia todo com porta abrindo, reposição constante e calor entrando a cada cliente. Quando o expositor de bebidas, o balcão de laticínios ou a geladeira de frios começa a perder temperatura, o prejuízo aparece rápido: produto fora da faixa adequada, cliente desistindo da compra e equipe improvisando com gelo. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende refrigeração comercial e industrial na cidade e na região, incluindo geladeiras, câmara frigorífica, walk-in cooler, beer cave e loja de peças. Este guia explica as verificações seguras para a equipe do comércio, os sinais de defeito que pedem diagnóstico técnico e como preparar as informações para um orçamento preciso, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'perdendo-temperatura',
+      heading: 'Expositor perdendo temperatura: verificações seguras da equipe',
+      paragraphs: [
+        'Antes de concluir que o equipamento quebrou, confira o que a operação do dia a dia mais altera: termostato ou controlador mexido por engano, porta que não fecha por completo por causa de caixas e garrafas encostadas, borracha de vedação suja, rasgada ou descolada, cortina de ar de expositor aberto bloqueada por produtos empilhados acima da linha indicada e mercadoria encostada nas saídas e no retorno do ar frio. Em expositores abertos, comuns para bebidas e laticínios, empilhar produto além do limite quebra a cortina de ar e faz a parte da frente esquentar mesmo com o motor trabalhando normalmente.',
+        'Observe também o ambiente: expositor encostado em parede sem ventilação, condensador coberto de poeira e gordura, aparelho ao lado de forno ou recebendo sol direto da vitrine no Centro, no Gravatá, no Praia Alegre ou no Armação exigem muito mais do sistema. Registre a temperatura do painel e, se houver, de um termômetro interno em horários fixos, anote desde quando o desvio começou e fotografe o painel e a etiqueta do equipamento. Não desligue e religue repetidas vezes, não gire o termostato para o máximo tentando compensar e não abra painéis elétricos nem o compartimento do motor: essas tentativas apagam sintomas importantes e podem agravar o defeito.',
+      ],
+      list: [
+        'Controlador na temperatura programada para o tipo de produto',
+        'Porta fechando por completo, com borracha limpa e íntegra',
+        'Produtos sem bloquear saídas, retorno e cortina de ar do expositor',
+        'Condensador livre de poeira, gordura, caixas e panos encostados',
+        'Temperatura do painel registrada com horário, desde o início do desvio',
+        'Foto da etiqueta do equipamento e do painel para enviar ao técnico',
+      ],
+    },
+    {
+      id: 'sinais-defeito-comercial',
+      heading: 'Sinais de defeito em geladeira comercial e balcão refrigerado',
+      paragraphs: [
+        'Motor ligado sem pausa e temperatura subindo, gelo excessivo no evaporador, ventilador interno parado ou fazendo ruído novo, água vazando para o piso da loja, disjuntor desarmando, cheiro de queimado, compressor tentando partir com estalos repetidos e alarme recorrente no controlador são sinais para chamar o técnico sem esperar o fim do expediente. As causas possíveis incluem condensador sujo, ventiladores com defeito, sistema de degelo falhando, sensor ou placa com problema, perda de fluido refrigerante por vazamento, compressor perdendo eficiência e defeitos elétricos. Só o diagnóstico com medições de temperatura, corrente e pressão separa uma limpeza e um ajuste de uma troca de peça.',
+        'Enquanto aguarda o atendimento, proteja a mercadoria: reduza a abertura das portas, transfira os itens mais perecíveis para outro equipamento refrigerado se houver, não coloque produto quente para resfriar no expositor já comprometido e avise o responsável pela loja sobre quais itens ficaram fora da temperatura adequada e por quanto tempo. Evite recarregar gás por conta própria ou contratar recarga sem localização de vazamento: se o fluido escapou, ele escapará de novo, e o comércio paga duas vezes pelo mesmo problema. O reparo correto encontra a causa, corrige, testa o ciclo completo de refrigeração e degelo e só então libera o equipamento para voltar à rotina.',
+      ],
+    },
+    {
+      id: 'manutencao-comercio',
+      heading: 'Manutenção que evita a parada em plena temporada',
+      paragraphs: [
+        'Comércio de praia vive de temporada, e é justamente no calor, com a loja cheia e a porta abrindo sem parar, que o expositor fraco entrega o problema. A manutenção preventiva programada antes dos períodos de maior movimento inspeciona condensador, evaporador, ventiladores, drenos, vedação das portas, controlador e parte elétrica, e aponta o que deve ser corrigido com a loja em ritmo normal, não em emergência. A frequência ideal depende do tipo de operação, do ambiente e do histórico de cada equipamento, e deve ser combinada com a equipe técnica conforme a realidade do comércio — um mercado no Centro de Penha, uma conveniência em Balneário Piçarras e um restaurante em Navegantes têm cargas e ritmos bem diferentes.',
+        'A equipe da loja também faz parte da manutenção: registro diário de temperatura, limpeza externa das grades conforme orientação, organização dos produtos sem bloquear o fluxo de ar, comunicação imediata de ruído novo, gelo excessivo ou água no piso. Esse histórico simples transforma uma emergência confusa em um diagnóstico rápido, porque o técnico já sabe se o desvio foi brusco ou se veio piorando ao longo de dias. Para comércios que dependem de vários equipamentos — expositor, câmara fria, walk-in cooler, beer cave, máquina de gelo e chopeira —, vale tratar a refrigeração como um conjunto, e não esperar cada aparelho quebrar separadamente.',
+      ],
+    },
+    {
+      id: 'chamar-bc-comercial',
+      heading: 'Quando chamar a BC Refrigeração em Penha e região',
+      paragraphs: [
+        'Chame um técnico se a geladeira comercial, o expositor ou o balcão refrigerado não mantiver a temperatura após as verificações básicas, se houver gelo excessivo, vazamento de água, ruído novo, alarme recorrente ou disjuntor desarmando. Para agilizar, envie pelo WhatsApp (47) 3305-9452 o tipo de comércio, o bairro ou a cidade, fotos do equipamento, da etiqueta e do painel, a temperatura programada e a atual e desde quando o problema foi percebido. O atendimento parte da sede no Centro de Penha e alcança bairros da cidade e cidades da região listadas no site, como Balneário Piçarras, Navegantes, Itajaí e Barra Velha, conforme disponibilidade confirmada no contato. Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Expositor de bebidas não gela como antes: é falta de gás?', answer: 'Nem sempre. Condensador sujo, produtos bloqueando a cortina de ar, vedação da porta, ventilador, degelo, sensor, placa e compressor também causam esse sintoma. Quando há perda de fluido refrigerante, existe vazamento a localizar e corrigir; recarregar sem encontrar a causa faz o problema voltar.' },
+    { question: 'Posso continuar vendendo com o expositor acima da temperatura?', answer: 'Produtos perecíveis fora da faixa adequada por tempo prolongado representam risco para o cliente e para o comércio. Reduza a abertura das portas, transfira o que for possível para outro equipamento, registre temperaturas e horários e acione o técnico. Em caso de dúvida sobre a segurança de um alimento, não o comercialize.' },
+    { question: 'Vocês atendem balcão refrigerado, expositor e geladeira comercial?', answer: 'Sim. Além de geladeiras, a BC Refrigeração trabalha com refrigeração comercial e industrial em Penha e região, incluindo câmara frigorífica, walk-in cooler, beer cave, chiller, máquinas de gelo e de sorvete e chopeiras. Confirme o atendimento ao seu equipamento pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Vale fazer manutenção preventiva antes da temporada?', answer: 'Sim. Inspecionar condensador, evaporador, ventiladores, drenos, vedações e controlador antes do período de maior movimento reduz o risco de parada com a loja cheia e permite corrigir desgastes em ritmo programado. A frequência ideal é combinada conforme o tipo de comércio e o histórico do equipamento.' },
+    { question: 'O que informar ao pedir atendimento para o comércio?', answer: 'Tipo de comércio, bairro ou cidade, fotos do equipamento, da etiqueta e do painel, temperatura programada e atual, desde quando o desvio começou e se há gelo excessivo, vazamento, ruído ou alarme. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/servicos/conserto-geladeiras', label: 'Conserto de geladeiras — página do serviço' },
+    { to: '/servicos/walk-in-cooler', label: 'Walk-in cooler para comércios em Penha e região' },
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica — página do serviço' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica para comércios' },
+    { to: '/refrigeracao/balneario-picarras', label: 'Refrigeração em Balneário Piçarras' },
+  ],
+  date: '2026-12-14',
+  waText: 'Olá! Tenho uma geladeira comercial/expositor no meu comércio e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+const chopeira: ArticleData = {
+  path: '/blog/chopeira-nao-gela-bares-penha-sc-temporada',
+  title: 'Chopeira não gela em Penha SC: preparo de bares e restaurantes para a temporada',
+  description: 'Chopeira servindo chope quente, com espuma demais ou vazando em Penha? Guia de conserto, limpeza e preparo de bares e restaurantes para a temporada com a BC Refrigeração.',
+  imagePath: '/chopeira-bares-penha-temporada.svg',
+  ogImagePath: '/og-chopeira-bares-penha-temporada.jpg',
+  imageAlt: 'Técnico ajustando uma chopeira profissional de balcão em bar de praia em Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Chopeiras • Bares e restaurantes de Penha — SC',
+  h1: 'Chopeira não gela em Penha: preparo para a temporada',
+  lead: 'Outras pessoas pesquisaram por conserto de chopeira, chope quente, espuma demais e manutenção de chopeira em Penha. Este guia separa ajuste de operação de defeito do sistema frigorífico.',
+  intro: 'Para bares, restaurantes, quiosques e pousadas de Penha, a chopeira é um dos equipamentos que mais aparecem no resultado da temporada: chope na temperatura certa, com espuma consistente, vende; chope quente, espumando demais ou com gosto estranho gera reclamação na mesa e desperdício no barril. Quando a chopeira não gela, congela a serpentina, vaza, faz barulho ou perde pressão, a causa pode estar na operação — barril recém-trocado e ainda quente, regulagem de pressão, torneira e linhas sem limpeza — ou em defeito do sistema de refrigeração, do termostato, do ventilador, do compressor ou de vazamento de fluido. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende chopeiras e refrigeração comercial na cidade e na região. Este guia mostra o que a equipe do bar pode verificar com segurança, os sinais que pedem técnico e como preparar o equipamento antes do movimento forte, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'chope-quente-espuma',
+      heading: 'Chope quente ou espuma demais: verificações seguras da equipe',
+      paragraphs: [
+        'Comece pela operação: o barril acabou de ser trocado ou chegou quente do depósito? Barril precisa estar resfriado antes de servir bem, e trocar o barril no meio do movimento, com o novo ainda em temperatura ambiente, derruba a qualidade do chope mesmo com a chopeira perfeita. Confira se a chopeira está ligada na tomada e no disjuntor correto, se o termostato ou controlador não foi alterado, se a porta do balcão refrigerado fecha por completo e se barris, caixas e panos não estão bloqueando a ventilação do condensador. Observe se o copo está quente, recém-saído da lava-louças, o que também aumenta a espuma e passa a impressão de chope quente.',
+        'Espuma excessiva, chope saindo fraco ou jato irregular também podem nascer fora da refrigeração: pressão do gás desregulada para o tipo de chope e para o comprimento da linha, torneira suja ou com vedação gasta, mangueiras e conexões com vazamento de gás e linhas sem a limpeza periódica recomendada. Registre o sintoma com precisão — quente, espumando, fraco, congelando, vazando, com gosto estranho — e desde quando ele aparece: só no primeiro chope do dia, só depois de trocar o barril, só nos horários de maior movimento ou o tempo todo. Essa descrição vale mais para o diagnóstico do que simplesmente dizer que a chopeira não gela, e deve ser enviada junto com fotos do equipamento e do painel, quando houver.',
+      ],
+      list: [
+        'Barril resfriado antes de entrar em serviço, sem troca quente no movimento',
+        'Chopeira ligada, controlador na temperatura programada e porta vedando',
+        'Condensador livre de caixas, barris e panos encostados',
+        'Pressão do gás conferida conforme orientação do fornecedor do chope',
+        'Torneiras, linhas e conexões limpas e sem vazamento aparente',
+        'Sintoma registrado: quente, espuma, fraco, congelando ou vazando',
+      ],
+    },
+    {
+      id: 'sinais-defeito-chopeira',
+      heading: 'Sinais de defeito no sistema frigorífico da chopeira',
+      paragraphs: [
+        'Chame o técnico se a chopeira não baixar a temperatura mesmo com barril resfriado e operação correta, se formar gelo excessivo na serpentina ou nas linhas a ponto de travar o fluxo, se o compressor fizer estalos repetidos sem partir, se o ventilador parar, se houver vazamento de água constante sob o balcão, cheiro de queimado, disjuntor desarmando ou ruído novo e crescente. As causas possíveis incluem condensador sujo de gordura e poeira — muito comum em cozinha e bar de praia —, termostato ou sensor com defeito, ventilador parado, perda de fluido refrigerante por vazamento, compressor perdendo eficiência e defeitos elétricos. Como nos demais equipamentos de refrigeração comercial, recarregar gás sem localizar vazamento não resolve a causa.',
+        'Enquanto aguarda o atendimento, não force o equipamento ligando e desligando em sequência, não gire o termostato para o mínimo tentando compensar e não abra painéis elétricos nem o compartimento do motor. Se houver cheiro de queimado, faísca ou disjuntor desarmando repetidamente, desligue da tomada e acione o técnico. Para não perder o barril, mantenha-o resfriado em câmara fria, geladeira comercial ou gelo, conforme a estrutura do estabelecimento, e avise a equipe de salão sobre a limitação do serviço até a normalização, em vez de servir chope fora do padrão.',
+      ],
+    },
+    {
+      id: 'preparo-temporada-chopeira',
+      heading: 'Preparo da chopeira antes da temporada e dos feriados',
+      paragraphs: [
+        'O melhor momento de descobrir uma chopeira fraca é antes do feriado prolongado, não na sexta-feira à noite com a casa cheia. Uma revisão programada inspeciona o sistema frigorífico, a limpeza do condensador, ventiladores, termostato ou controlador, vedação das portas, drenos e parte elétrica, além de orientar a equipe sobre limpeza de linhas e torneiras conforme as recomendações do fornecedor da bebida. Bares e restaurantes no Centro, no Gravatá, no Praia Alegre, no Armação e nos demais bairros de Penha, assim como em Balneário Piçarras e Navegantes, ganham previsibilidade ao tratar chopeira, máquina de gelo, expositor de bebidas e câmara fria como um conjunto único de refrigeração do estabelecimento.',
+        'A rotina da equipe também conta: registrar a temperatura do balcão, manter o condensador livre, não usar o espaço do motor como depósito, limpar respingos que atraem sujeira para as grades e comunicar ruído novo, gelo excessivo ou queda de rendimento no mesmo dia. Equipamento que piora devagar costuma avisar antes de parar; quem anota o aviso transforma uma emergência de sábado à noite em uma visita programada durante a semana. A frequência das revisões deve ser combinada com a equipe técnica conforme o volume de chope servido, o ambiente e o histórico do equipamento.',
+      ],
+    },
+    {
+      id: 'chamar-bc-chopeira',
+      heading: 'Quando chamar a BC Refrigeração em Penha e região',
+      paragraphs: [
+        'Chame um técnico se a chopeira não gelar mesmo com barril resfriado e operação conferida, se congelar as linhas, vazar, fizer ruído novo, desarmar o disjuntor ou perder rendimento de forma progressiva. Para agilizar, envie pelo WhatsApp (47) 3305-9452 o tipo de estabelecimento, o bairro ou a cidade, fotos da chopeira e da etiqueta, o sintoma exato e desde quando ele aparece. O atendimento parte da sede no Centro de Penha e alcança bairros da cidade e cidades da região listadas no site, como Balneário Piçarras, Navegantes, Itajaí e Barra Velha, conforme disponibilidade confirmada no contato. Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Chopeira servindo chope quente é sempre defeito?', answer: 'Não. Barril recém-trocado e ainda quente, copo quente, porta do balcão mal vedada, condensador bloqueado e controlador alterado também causam chope quente. Se, com barril resfriado e operação conferida, a temperatura não baixar, pode haver defeito no sistema frigorífico e é hora de diagnóstico técnico.' },
+    { question: 'Espuma demais significa que a chopeira quebrou?', answer: 'Nem sempre. Pressão do gás desregulada, torneira suja ou com vedação gasta, linhas sem limpeza, barril quente ou agitado e copo quente aumentam a espuma. Persistindo após conferir operação e limpeza, o técnico avalia também a parte de refrigeração e as linhas do sistema.' },
+    { question: 'Vocês atendem chopeira de bares e restaurantes em Penha?', answer: 'Sim. A BC Refrigeração atende chopeiras e refrigeração comercial em Penha e região, junto com máquina de gelo, expositor, câmara frigorífica, walk-in cooler e beer cave. Confirme o atendimento ao seu equipamento pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Vale revisar a chopeira antes da temporada?', answer: 'Sim. Revisar sistema frigorífico, condensador, ventiladores, controlador, vedações e parte elétrica antes do movimento forte reduz o risco de parada com a casa cheia e permite corrigir desgastes em visita programada. A frequência ideal depende do volume servido e do histórico do equipamento.' },
+    { question: 'O que informar ao pedir atendimento para a chopeira?', answer: 'Tipo de estabelecimento, bairro ou cidade, fotos da chopeira e da etiqueta, sintoma exato — quente, espuma, fraco, congelando ou vazando —, desde quando aparece e se piora nos horários de maior movimento. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/chopeiras', label: 'Chopeiras — página do serviço' },
+    { to: '/servicos/beer-cave', label: 'Beer cave para bares e lojas em Penha e região' },
+    { to: '/blog/maquina-de-gelo-comercios-penha-sc-temporada', label: 'Máquina de gelo para comércios em Penha na temporada' },
+    { to: '/blog/geladeira-comercial-expositor-mercados-penha-sc', label: 'Geladeira comercial e expositor para mercados em Penha' },
+    { to: '/refrigeracao/penha/gravata', label: 'Refrigeração no Gravatá, em Penha' },
+  ],
+  date: '2026-12-14',
+  waText: 'Olá! A chopeira do meu estabelecimento não está gelando bem e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+export function BlogGeladeiraComercialPage() { return <ArticlePage data={geladeiraComercial} />; }
+export function BlogChopeiraBaresPage() { return <ArticlePage data={chopeira} />; }

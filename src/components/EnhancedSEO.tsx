@@ -20,7 +20,7 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   description,
   canonicalPath = '',
   keywords = [],
-  ogImage = 'https://www.bcrefrigeracaosc.com.br/bc-logo.png',
+  ogImage = 'https://www.bcrefrigeracaosc.com.br/og-bc-refrigeracao.jpg',
   ogType = 'website',
   schema,
   geoPosition,
@@ -127,6 +127,9 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:image" content={ogImage} />
       <meta property="og:type" content={ogType} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:type" content="image/jpeg" />
       <meta property="og:locale" content="pt_BR" />
       <meta property="og:site_name" content={companyData.name} />
 

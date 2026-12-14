@@ -43,6 +43,8 @@ export const allRoutesConfigs: RouteConfig[] = [
   { path: '/blog/container-reefer-alarmou-navegantes-itajai-o-que-registrar', name: 'Container reefer alarmou em Navegantes e Itajaí', priority: 0.8, changefreq: 'monthly' },
   { path: '/blog/lava-e-seca-nao-seca-nao-centrifuga-penha-sc', name: 'Lava e seca não seca ou não centrifuga em Penha', priority: 0.8, changefreq: 'monthly' },
   { path: '/blog/maquina-de-gelo-comercios-penha-sc-temporada', name: 'Máquina de gelo para comércios em Penha na temporada', priority: 0.8, changefreq: 'monthly' },
+  { path: '/blog/geladeira-comercial-expositor-mercados-penha-sc', name: 'Geladeira comercial e expositor para mercados em Penha', priority: 0.8, changefreq: 'monthly' },
+  { path: '/blog/chopeira-nao-gela-bares-penha-sc-temporada', name: 'Chopeira não gela em Penha: preparo para a temporada', priority: 0.8, changefreq: 'monthly' },
   { path: '/conserto-lava-e-seca-penha-sc', name: 'Conserto de lava e seca', priority: 0.8, changefreq: 'monthly' },
   { path: '/assistencia-lava-e-seca-lg-penha', name: 'Lava e seca LG', priority: 0.8, changefreq: 'monthly' },
   { path: '/assistencia-lava-e-seca-samsung-penha', name: 'Lava e seca Samsung', priority: 0.8, changefreq: 'monthly' },
