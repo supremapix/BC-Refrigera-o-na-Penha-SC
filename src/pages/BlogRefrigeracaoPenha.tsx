@@ -652,3 +652,132 @@ const chopeira: ArticleData = {
 
 export function BlogGeladeiraComercialPage() { return <ArticlePage data={geladeiraComercial} />; }
 export function BlogChopeiraBaresPage() { return <ArticlePage data={chopeira} />; }
+
+const picarrasBarraVelha: ArticleData = {
+  path: '/blog/refrigeracao-balneario-picarras-barra-velha-sc',
+  title: 'Refrigeração em Balneário Piçarras e Barra Velha SC: conserto e manutenção para comércios e residências',
+  description: 'Geladeira, expositor, câmara frigorífica ou ar-condicionado com defeito em Balneário Piçarras ou Barra Velha? Guia de conserto e manutenção com atendimento a partir de Penha.',
+  imagePath: '/refrigeracao-picarras-barra-velha.svg',
+  ogImagePath: '/og-refrigeracao-picarras-barra-velha.jpg',
+  imageAlt: 'Técnico conferindo a temperatura de uma geladeira comercial em mercado de Balneário Piçarras, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração na região • Balneário Piçarras e Barra Velha — SC',
+  h1: 'Refrigeração em Balneário Piçarras e Barra Velha',
+  lead: 'Outras pessoas pesquisaram por conserto de geladeira em Balneário Piçarras, manutenção de expositor em Barra Velha e técnico de refrigeração perto de Penha. Este guia reúne o que observar em cada cidade antes de chamar o atendimento.',
+  intro: 'Balneário Piçarras e Barra Velha são cidades vizinhas de Penha, ligadas pela BR-101 e pela faixa de praia do litoral norte catarinense, com mercados, peixarias, restaurantes, pousadas, sorveterias e um comércio que gira forte na temporada de verão. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende refrigeração residencial, comercial e industrial na cidade e na região, incluindo geladeiras, expositores, câmara frigorífica, walk-in cooler, beer cave, máquinas de gelo e de sorvete, chopeiras, ar-condicionado e lava e seca. As páginas de localidades do site descrevem regiões atendidas a partir da sede, não filiais independentes. Este guia explica as verificações seguras para moradores e comércios de Balneário Piçarras e Barra Velha, os sinais que pedem diagnóstico técnico e como preparar as informações para um orçamento preciso, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'picarras-comercio-praia',
+      heading: 'Balneário Piçarras: refrigeração para o comércio da orla e do Centro',
+      paragraphs: [
+        'Em Balneário Piçarras, o movimento se concentra na orla, no Centro e nos bairros residenciais que recebem veranistas na temporada. Mercados, conveniências, peixarias, restaurantes e pousadas trabalham com expositor de bebidas, balcão refrigerado, câmara frigorífica e máquina de gelo sob carga máxima justamente nos dias mais quentes, quando a maresia e o calor aceleram o desgaste de condensadores, ventiladores e borrachas de vedação.',
+        'Antes de concluir que o equipamento quebrou, confira o básico que a própria equipe pode verificar com segurança: porta fechando por completo sem caixas encostadas, borracha de vedação limpa e sem rasgos, controlador na temperatura programada, condensador sem poeira e gordura acumuladas e nada bloqueando a saída e o retorno do ar frio. Em expositor aberto, respeite a linha limite de empilhamento: produto acima dela quebra a cortina de ar e esquenta a frente do expositor mesmo com o motor trabalhando.',
+      ],
+    },
+    {
+      id: 'barra-velha-br101',
+      heading: 'Barra Velha: geladeiras e câmaras sob o ritmo da BR-101 e da temporada',
+      paragraphs: [
+        'Barra Velha recebe fluxo intenso de viajantes pela BR-101 e lota praias e comércios no verão. Postos, restaurantes de beira de estrada, mercados, açougues e peixarias dependem de geladeira comercial, expositor e câmara frigorífica funcionando sem pausa; uma perda de temperatura em fim de semana de movimento vira prejuízo com mercadoria e clientes em poucas horas.',
+        'Sinais que pedem diagnóstico técnico e não devem ser ignorados: temperatura subindo aos poucos ao longo dos dias, gelo excessivo em um ponto só do evaporador, compressor ligando e desligando em ciclos curtos, ruído novo, vazamento de água ou de fluido, disjuntor desarmando e conta de energia subindo sem mudança na operação. Anote desde quando cada sinal aparece e se ele piora nos horários de maior calor e movimento — essa informação acelera a triagem pelo WhatsApp.',
+      ],
+    },
+    {
+      id: 'residencias-veraneio',
+      heading: 'Casas de veraneio e residências: geladeira, lava e seca e ar-condicionado',
+      paragraphs: [
+        'Nas duas cidades, muitas casas e apartamentos ficam fechados por semanas e reabrem na temporada com geladeira, lava e seca e ar-condicionado parados há muito tempo. Ao religar, observe: geladeira que não gela após algumas horas com a porta fechada, lava e seca que não centrifuga ou não seca, ar-condicionado que ventila sem gelar ou pinga para dentro do ambiente. Poeira, vedação ressecada e dreno entupido são causas frequentes após período fechado.',
+        'Evite forçar o equipamento por dias seguidos nessas condições: o compressor de uma geladeira que não alcança a temperatura trabalha sem descanso e o defeito pequeno pode virar troca de componente maior. Fotografe a etiqueta do aparelho, o sintoma e, quando houver, o código de erro no painel — e envie tudo no primeiro contato.',
+      ],
+    },
+    {
+      id: 'preparar-atendimento-regiao',
+      heading: 'Como preparar o atendimento em Balneário Piçarras ou Barra Velha',
+      paragraphs: [
+        'Para agilizar o orçamento, envie pelo WhatsApp (47) 3305-9452 a cidade e o bairro, o tipo de equipamento, fotos da etiqueta e do defeito, o sintoma exato e desde quando ele aparece. Em comércios, informe também o horário de menor movimento para a visita e se há mercadoria perecível em risco, para a equipe priorizar a triagem. O atendimento parte da sede no Centro de Penha e alcança Balneário Piçarras, Barra Velha e as demais cidades da região listadas no site, conforme disponibilidade confirmada no contato.',
+        'Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço — esta página não publica preços nem prazos, porque o diagnóstico correto depende do modelo, do defeito encontrado e do acesso ao local.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende em Balneário Piçarras?', answer: 'Sim. Balneário Piçarras está entre as cidades atendidas a partir da sede em Penha, para refrigeração residencial, comercial e industrial. Confirme a disponibilidade para o seu endereço e equipamento pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Vocês consertam geladeira comercial e expositor em Barra Velha?', answer: 'Sim. A BC atende geladeira comercial, expositor de bebidas, balcão refrigerado e câmara frigorífica em Barra Velha e região, além de máquina de gelo, chopeira e beer cave para comércios. Envie fotos e o sintoma para a triagem inicial.' },
+    { question: 'Casa de veraneio fechada por meses: o que conferir na geladeira ao religar?', answer: 'Limpe a borracha de vedação, confira se a porta fecha por completo, não encoste alimentos nas saídas de ar e aguarde algumas horas com a porta fechada. Se a temperatura não baixar, se houver ruído novo ou gelo em um ponto só, desligue e chame o técnico para não forçar o compressor.' },
+    { question: 'O atendimento em Balneário Piçarras e Barra Velha tem o mesmo contato de Penha?', answer: 'Sim. O contato é único: WhatsApp (47) 3305-9452 e e-mail contato@bcrefrigeracaosc.com.br, com atendimento a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. As páginas de localidades descrevem regiões atendidas, não filiais.' },
+    { question: 'O que informar ao pedir orçamento de refrigeração na região?', answer: 'Cidade e bairro, tipo de equipamento, fotos da etiqueta e do defeito, sintoma exato, desde quando aparece e, em comércios, o melhor horário para a visita. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/refrigeracao/balneario-picarras', label: 'Refrigeração em Balneário Piçarras' },
+    { to: '/refrigeracao/barra-velha', label: 'Refrigeração em Barra Velha' },
+    { to: '/blog/geladeira-comercial-expositor-mercados-penha-sc', label: 'Geladeira comercial e expositor para mercados em Penha' },
+    { to: '/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto', label: 'Refrigeração em Navegantes e Itajaí: porto, aeroporto e comércios' },
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica — página do serviço' },
+  ],
+  date: '2026-12-16',
+  waText: 'Olá! Preciso de atendimento de refrigeração em Balneário Piçarras ou Barra Velha e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+const navegantesItajai: ArticleData = {
+  path: '/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto',
+  title: 'Refrigeração em Navegantes e Itajaí SC: container reefer, comércios e residências',
+  description: 'Container reefer, câmara frigorífica, geladeira comercial ou ar-condicionado em Navegantes e Itajaí? Guia de atendimento para logística, comércios e residências da região.',
+  imagePath: '/refrigeracao-navegantes-itajai.svg',
+  ogImagePath: '/og-refrigeracao-navegantes-itajai.jpg',
+  imageAlt: 'Técnico conferindo container reefer em pátio logístico na região de Navegantes e Itajaí, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração na região • Navegantes e Itajaí — SC',
+  h1: 'Refrigeração em Navegantes e Itajaí: porto, aeroporto e comércios',
+  lead: 'Outras pessoas pesquisaram por container reefer em Navegantes, manutenção de câmara frigorífica em Itajaí e conserto de geladeira comercial na região do porto e do aeroporto. Este guia reúne o essencial para empresas e moradores.',
+  intro: 'Navegantes e Itajaí formam um dos polos logísticos mais importantes de Santa Catarina: porto, aeroporto, terminais, transportadoras e distribuidoras movimentam cargas refrigeradas todos os dias, e o comércio das duas cidades atende moradores, trabalhadores e viajantes o ano inteiro. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende a região com refrigeração comercial e industrial, container reefer, câmara frigorífica, walk-in cooler, geladeiras e expositores, ar-condicionado, máquinas de gelo e lava e seca. As páginas de localidades do site descrevem regiões atendidas a partir da sede, não filiais independentes. Este guia explica o que registrar em uma ocorrência com reefer, os cuidados de comércios e distribuidoras com a cadeia do frio e as verificações seguras para residências, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'reefer-navegantes-itajai',
+      heading: 'Container reefer em Navegantes e Itajaí: o que registrar na ocorrência',
+      paragraphs: [
+        'Quando um container reefer alarma, desvia da temperatura programada ou para de refrigerar, o tempo de registro vale tanto quanto o reparo. Anote e fotografe o código do alarme no controlador, a temperatura programada (setpoint), a temperatura interna no momento da leitura, o número do container, a carga transportada e o horário em que o desvio foi percebido. Se houver leitura de retorno e de insuflamento, registre as duas.',
+        'Não apague alarmes nem altere o setpoint antes de registrar: o histórico do controlador ajuda o técnico a distinguir falha de sensor, problema de fluxo de ar, degelo interrompido ou defeito no sistema frigorífico. Mantenha as portas fechadas, confira a alimentação elétrica do pátio e informe a ocorrência pelo WhatsApp (47) 3305-9452 com os dados registrados, para a triagem considerar a urgência da carga.',
+      ],
+    },
+    {
+      id: 'camara-frigorifica-distribuidoras',
+      heading: 'Câmara frigorífica e walk-in cooler para distribuidoras e comércios',
+      paragraphs: [
+        'Distribuidoras, atacadistas, supermercados, restaurantes e peixarias de Navegantes e Itajaí dependem de câmara frigorífica e walk-in cooler em operação contínua. Os sinais de alerta mais comuns são temperatura subindo em horários de pico de abertura de porta, gelo excessivo no evaporador, cortina de PVC danificada, borracha de porta sem vedação, condensador sujo e compressor trabalhando sem pausa.',
+        'A manutenção preventiva programada — limpeza de condensador e evaporador, conferência de ventiladores, controladores, vedações e parte elétrica — reduz paradas não planejadas e ajuda a manter a cadeia do frio documentada para clientes e fiscalizações. A frequência ideal depende do volume movimentado, do ambiente e do histórico do equipamento, e é combinada com a equipe técnica.',
+      ],
+    },
+    {
+      id: 'comercio-residencias-itajai-navegantes',
+      heading: 'Comércios e residências: geladeira, ar-condicionado e lava e seca',
+      paragraphs: [
+        'Fora da logística, as duas cidades têm comércio forte e bairros residenciais em crescimento, com demanda constante por conserto de geladeira e expositor, instalação e limpeza de ar-condicionado e reparo de lava e seca. As verificações seguras são as mesmas: vedação da porta, controlador, condensador limpo, drenos desobstruídos e nada bloqueando a circulação do ar frio.',
+        'Persistindo o sintoma — não gela, gela demais em um ponto só, vaza, faz ruído novo ou desarma o disjuntor — o caminho é o diagnóstico técnico. Envie fotos da etiqueta do aparelho, do sintoma e do código de erro, quando houver, junto com o bairro e a cidade, para agilizar o orçamento.',
+      ],
+    },
+    {
+      id: 'preparar-atendimento-navegantes-itajai',
+      heading: 'Como preparar o atendimento em Navegantes ou Itajaí',
+      paragraphs: [
+        'Empresas de logística devem enviar número do container ou identificação da câmara, setpoint, temperatura atual, código de alarme e fotos do controlador. Comércios e residências enviam tipo de equipamento, fotos da etiqueta, sintoma e desde quando ele aparece. O atendimento parte da sede no Centro de Penha e alcança Navegantes, Itajaí e as demais cidades da região listadas no site, conforme disponibilidade confirmada no contato pelo WhatsApp (47) 3305-9452.',
+        'Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço — esta página não publica preços nem prazos, porque o diagnóstico depende do modelo, do defeito e das condições do local.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende container reefer em Navegantes e Itajaí?', answer: 'Sim. Container reefer está entre os serviços da BC para a região de Penha, que inclui Navegantes e Itajaí. Em uma ocorrência, registre código do alarme, setpoint, temperatura interna e número do container e envie pelo WhatsApp (47) 3305-9452 para a triagem.' },
+    { question: 'O que fazer quando o reefer alarma no pátio?', answer: 'Mantenha as portas fechadas, confira a alimentação elétrica, fotografe o controlador com o código do alarme e anote setpoint, temperatura interna e horário. Não apague o alarme nem mude o setpoint antes de registrar, pois o histórico orienta o diagnóstico.' },
+    { question: 'Vocês fazem manutenção preventiva de câmara frigorífica em Itajaí?', answer: 'Sim. A BC atende câmara frigorífica e walk-in cooler em Itajaí e região, com manutenção corretiva e preventiva programada conforme o volume e o histórico do equipamento. Peça a avaliação pelo WhatsApp (47) 3305-9452.' },
+    { question: 'O atendimento em Navegantes e Itajaí sai de Penha?', answer: 'Sim. O atendimento parte da sede na Av. Antônio J. Tavares, 90, no Centro de Penha, e as páginas de localidades descrevem regiões atendidas, não filiais independentes. Confirme a disponibilidade para o seu endereço no contato.' },
+    { question: 'Quais informações agilizam o orçamento na região?', answer: 'Para reefer e câmara: identificação do equipamento, setpoint, temperatura atual e código de alarme. Para geladeira, ar-condicionado e lava e seca: fotos da etiqueta, sintoma exato e desde quando aparece, além de cidade e bairro.' },
+  ],
+  related: [
+    { to: '/refrigeracao/navegantes', label: 'Refrigeração em Navegantes' },
+    { to: '/refrigeracao/itajai', label: 'Refrigeração em Itajaí' },
+    { to: '/blog/container-reefer-alarmou-navegantes-itajai-o-que-registrar', label: 'Container reefer alarmou em Navegantes e Itajaí: o que registrar' },
+    { to: '/blog/refrigeracao-balneario-picarras-barra-velha-sc', label: 'Refrigeração em Balneário Piçarras e Barra Velha' },
+    { to: '/servicos/conserto-container-reefer', label: 'Container reefer — página do serviço' },
+  ],
+  date: '2026-12-16',
+  waText: 'Olá! Preciso de atendimento de refrigeração em Navegantes ou Itajaí e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+export function BlogPicarrasBarraVelhaPage() { return <ArticlePage data={picarrasBarraVelha} />; }
+export function BlogNavegantesItajaiPage() { return <ArticlePage data={navegantesItajai} />; }
