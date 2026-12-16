@@ -68,7 +68,7 @@ export function AppContent() {
               <Route path="/blog/lava-e-seca-nao-seca-nao-centrifuga-penha-sc" element={<BlogLavaSecaNaoSecaPage />} />
               <Route path="/blog/maquina-de-gelo-comercios-penha-sc-temporada" element={<BlogMaquinaGeloComerciosPage />} />
               <Route path="/blog/geladeira-comercial-expositor-mercados-penha-sc" element={<BlogGeladeiraComercialPage />} />
-              <Route path="/blog/chopeira-nao-gela-bares-penha-sc-temporada" element={<BlogChopeiraBaresPage, BlogPicarrasBarraVelhaPage, BlogNavegantesItajaiPage />} />
+              <Route path="/blog/chopeira-nao-gela-bares-penha-sc-temporada" element={<BlogChopeiraBaresPage />} />
               <Route path="/blog/refrigeracao-balneario-picarras-barra-velha-sc" element={<BlogPicarrasBarraVelhaPage />} />
               <Route path="/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto" element={<BlogNavegantesItajaiPage />} />
               {/* Refrigeração Comercial e Industrial Routes */}
