@@ -781,3 +781,148 @@ const navegantesItajai: ArticleData = {
 
 export function BlogPicarrasBarraVelhaPage() { return <ArticlePage data={picarrasBarraVelha} />; }
 export function BlogNavegantesItajaiPage() { return <ArticlePage data={navegantesItajai} />; }
+
+const beerCaveWalkIn: ArticleData = {
+  path: '/blog/beer-cave-walk-in-cooler-penha-sc-bares-mercados',
+  title: 'Beer cave e walk-in cooler em Penha SC: instalação, conserto e manutenção para bares e mercados',
+  description: 'Beer cave ou walk-in cooler esquentando, com gelo no evaporador ou porta sem vedar em Penha? Guia completo de instalação, conserto e manutenção para bares, mercados e conveniências.',
+  imagePath: '/beer-cave-walk-in-cooler-penha.svg',
+  ogImagePath: '/og-beer-cave-walk-in-cooler-penha.jpg',
+  imageAlt: 'Técnico conferindo o controlador de temperatura de uma beer cave com portas de vidro cheias de bebidas em mercado de Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração comercial • Penha — SC',
+  h1: 'Beer cave e walk-in cooler em Penha',
+  lead: 'Outras pessoas pesquisaram por beer cave para bar, walk-in cooler para mercado e câmara de bebidas que não gela em Penha. Este guia reúne o que observar antes de chamar o atendimento e como manter a temperatura estável na temporada.',
+  intro: 'A beer cave — a câmara de bebidas em que o cliente entra para escolher cervejas e refrigerantes gelados — e o walk-in cooler viraram peça central de mercados, conveniências, bares e distribuidoras de bebidas em Penha e na região. Diferente de uma geladeira comum, são ambientes refrigerados inteiros: porta de acesso, painéis isolantes, evaporador, condensador, controlador e iluminação trabalham juntos, e uma falha pequena derruba a temperatura de todo o estoque de uma vez. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende instalação, conserto e manutenção de beer cave, walk-in cooler e câmara frigorífica para comércios da cidade e da região. Este guia explica os sinais de alerta, as verificações seguras da equipe do comércio e o que preparar para um orçamento preciso, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'beer-cave-diferenca',
+      heading: 'Beer cave e walk-in cooler: qual a diferença na prática',
+      paragraphs: [
+        'O walk-in cooler é a câmara fria de acesso interno usada para guardar bebidas, laticínios, hortifrúti e mercadorias em volume, normalmente atrás do salão de vendas. A beer cave usa a mesma base construtiva, mas é pensada para o cliente entrar: portas de vidro voltadas para a loja, prateleiras expositoras, iluminação que valoriza o produto e temperatura ajustada para bebidas, em geral acima da de uma câmara de congelados.',
+        'Nos dois casos, o desempenho depende do conjunto: isolamento dos painéis, vedação da porta, cortina de ar ou de PVC quando existe, dimensionamento do equipamento para o volume e para o número de aberturas por dia e manutenção em dia. Uma beer cave subdimensionada para o movimento da temporada trabalha no limite o dia inteiro, gasta mais energia e mesmo assim não segura a temperatura nos horários de pico.',
+      ],
+    },
+    {
+      id: 'sinais-alerta-beer-cave',
+      heading: 'Sinais de alerta: temperatura subindo, gelo e porta sem vedar',
+      paragraphs: [
+        'Os sinais que pedem diagnóstico técnico são parecidos nos dois equipamentos: temperatura interna subindo aos poucos ao longo dos dias, bebidas menos geladas no fundo da câmara, gelo excessivo em um ponto só do evaporador, ventilador ruidoso ou parado, compressor ligando e desligando em ciclos curtos, água acumulada no piso e conta de energia subindo sem aumento nas vendas.',
+        'A porta merece atenção redobrada: em beer cave, ela abre dezenas de vezes por dia. Dobradiça cansada, fechador sem força, borracha ressecada ou trincada e soleira danificada deixam o ar frio escapar a cada abertura e forçam o equipamento sem descanso. Se a porta não encosta por completo ou precisa ser empurrada para fechar, trate como prioridade — vedação é o item que mais pesa no consumo e na temperatura desse tipo de câmara.',
+      ],
+    },
+    {
+      id: 'verificacoes-equipe',
+      heading: 'Verificações seguras que a equipe do comércio pode fazer',
+      paragraphs: [
+        'Antes de chamar o técnico, a equipe pode verificar com segurança: porta fechando por completo em todo o contorno, borracha limpa e sem rasgos, controlador na temperatura programada, saídas e retornos de ar desobstruídos — caixas empilhadas contra o evaporador bloqueiam a circulação e criam pontos quentes — e condensador sem poeira e gordura acumuladas, em especial em lojas com fritura ou fluxo de rua.',
+        'Registre a temperatura em horários diferentes do dia, anote desde quando o sintoma aparece e fotografe o controlador e qualquer código de erro. Não desligue e religue o equipamento repetidas vezes para tentar forçar a recuperação, não altere parâmetros avançados do controlador e não mexa no circuito frigorífico: essas intervenções apagam evidências do defeito e podem transformar um ajuste simples em troca de componente.',
+      ],
+      list: [
+        'Porta fechando por completo, sem caixas ou engradados travando o fechamento',
+        'Borracha de vedação limpa, íntegra e aderindo em todo o contorno',
+        'Controlador na temperatura programada, sem códigos de erro no visor',
+        'Evaporador e retornos de ar livres, sem mercadoria encostada',
+        'Condensador limpo, sem poeira, gordura ou papelão acumulado',
+        'Piso interno seco, sem água acumulada perto da porta ou do dreno',
+      ],
+    },
+    {
+      id: 'manutencao-temporada',
+      heading: 'Manutenção preventiva antes da temporada em Penha',
+      paragraphs: [
+        'Em Penha, a temporada de verão concentra o maior movimento de bares, mercados e conveniências — e é justamente quando o calor e a umidade do litoral mais exigem da beer cave e do walk-in cooler. A revisão preventiva antes do pico inclui limpeza de condensador e evaporador, conferência de ventiladores, controlador, sensores, vedações, dobradiças, parte elétrica e dreno, além do registro das temperaturas de trabalho para comparação futura.',
+        'Para pedir o orçamento, envie pelo WhatsApp (47) 3305-9452 o tipo de equipamento, medidas aproximadas da câmara, fotos do controlador, do evaporador e da porta, o sintoma exato e desde quando ele aparece, além do horário de menor movimento para a visita. Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada equipamento e endereço — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração instala beer cave em Penha?', answer: 'A BC atende beer cave e walk-in cooler em Penha e região, incluindo instalação, conserto e manutenção para bares, mercados, conveniências e distribuidoras. Envie medidas, fotos do local e do equipamento pelo WhatsApp (47) 3305-9452 para a avaliação inicial.' },
+    { question: 'Minha beer cave não está gelando as bebidas. O que verificar primeiro?', answer: 'Confira se a porta fecha por completo, se a borracha veda em todo o contorno, se o controlador está na temperatura programada e se não há caixas bloqueando o evaporador. Persistindo a temperatura alta, com gelo em um ponto só ou compressor em ciclos curtos, o caminho é o diagnóstico técnico.' },
+    { question: 'Qual a diferença entre beer cave, walk-in cooler e câmara frigorífica?', answer: 'A base é a mesma: um ambiente refrigerado de acesso interno. A câmara frigorífica guarda estoque em volume; o walk-in cooler organiza produtos de giro no dia a dia; a beer cave é voltada para o cliente entrar e escolher bebidas, com portas de vidro e exposição para a loja.' },
+    { question: 'De quanto em quanto tempo fazer manutenção da beer cave?', answer: 'A frequência depende do movimento da loja, do ambiente e do histórico do equipamento. Comércios de alto giro em Penha costumam revisar antes da temporada e manter verificações periódicas de vedação, condensador e temperaturas. A equipe confirma o plano ideal após avaliar o equipamento.' },
+    { question: 'Vocês atendem walk-in cooler de mercado na região de Penha?', answer: 'Sim. O atendimento parte da sede na Av. Antônio J. Tavares, 90, no Centro de Penha, e alcança mercados e comércios da região listados no site, conforme disponibilidade confirmada no contato pelo WhatsApp (47) 3305-9452.' },
+  ],
+  related: [
+    { to: '/servicos/beer-cave', label: 'Beer cave — página do serviço' },
+    { to: '/servicos/walk-in-cooler', label: 'Walk-in cooler — página do serviço' },
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica — página do serviço' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica em Penha' },
+    { to: '/blog/geladeira-comercial-expositor-mercados-penha-sc', label: 'Geladeira comercial e expositor para mercados em Penha' },
+  ],
+  date: '2026-12-18',
+  waText: 'Olá! Tenho uma beer cave ou walk-in cooler em Penha e li o guia no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+const sistemaRak: ArticleData = {
+  path: '/blog/sistema-rak-refrigeracao-industrial-penha-sc',
+  title: 'Sistema RAK em Penha SC: refrigeração central para supermercados e indústrias, manutenção e sinais de falha',
+  description: 'Sistema RAK (rack de compressores) com alarme, compressor parando ou consumo alto em Penha e região? Guia de operação, manutenção preventiva e sinais que pedem diagnóstico técnico.',
+  imagePath: '/sistema-rak-refrigeracao-penha.svg',
+  ogImagePath: '/og-sistema-rak-refrigeracao-penha.jpg',
+  imageAlt: 'Técnico conferindo o painel de controle de um sistema RAK com compressores em paralelo e tubulações de cobre em casa de máquinas, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Refrigeração industrial • Penha e região — SC',
+  h1: 'Sistema RAK: refrigeração central para supermercados e indústrias',
+  lead: 'Outras pessoas pesquisaram por sistema RAK, rack de compressores para supermercado e refrigeração central com alarme em Penha e região. Este guia reúne como o sistema trabalha, os sinais de falha e o que registrar antes de chamar o atendimento.',
+  intro: 'O sistema RAK — também chamado de rack ou central de compressores em paralelo — é o coração da refrigeração de supermercados, atacadistas, distribuidoras e indústrias de alimentos: em vez de um motor para cada balcão ou câmara, vários compressores trabalham juntos em uma casa de máquinas, alimentando ilhas, expositores, câmaras frigoríficas e walk-in coolers ao mesmo tempo. Quando bem mantido, o RAK distribui a carga, economiza energia e mantém a operação rodando mesmo durante a manutenção de um dos compressores. Quando falha, o risco é coletivo: vários pontos de venda e de estoque esquentam juntos. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende sistema RAK e refrigeração comercial e industrial na cidade e na região. Este guia explica a operação segura, os sinais de alerta e como preparar as informações do atendimento, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'como-funciona-rak',
+      heading: 'Como o sistema RAK trabalha dentro do supermercado ou da indústria',
+      paragraphs: [
+        'No rack, os compressores em paralelo dividem a demanda de frio de todos os equipamentos ligados à central. O controlador eletrônico chama mais ou menos compressores conforme o horário, a temperatura externa e o movimento da loja: de madrugada, com poucas aberturas de porta, parte do conjunto descansa; no pico da tarde e da temporada, o conjunto inteiro pode ser exigido.',
+        'Essa lógica é o que torna o RAK eficiente — e também o que esconde defeitos no início. Um compressor parado ou com baixo rendimento pode ser compensado pelos demais por semanas, até o dia mais quente revelar que a central perdeu reserva. Por isso o acompanhamento de pressões, temperaturas, corrente elétrica e horas trabalhadas de cada compressor faz parte da operação, e não só do conserto.',
+      ],
+    },
+    {
+      id: 'sinais-falha-rak',
+      heading: 'Sinais de falha: alarme, pressão fora do padrão e consumo subindo',
+      paragraphs: [
+        'Sinais que pedem diagnóstico técnico em sistema RAK: alarmes recorrentes no controlador, pressão de sucção ou de descarga fora do padrão histórico, um compressor aquecendo mais que os outros ou sem partir, óleo fora do nível nos visores, vazamento de fluido refrigerante, condensador sujo ou com ventiladores parados e conta de energia subindo sem aumento de vendas ou de volume armazenado.',
+        'Na loja, o sintoma aparece longe da casa de máquinas: ilha ou expositor que não segura a temperatura no horário de pico, câmara que demora a recuperar depois do recebimento de mercadoria e gelo irregular nos evaporadores. Registre quais equipamentos apresentaram o sintoma, em quais horários e o que o controlador mostrava no momento — essa ponte entre a loja e a casa de máquinas acelera muito o diagnóstico.',
+      ],
+    },
+    {
+      id: 'o-que-registrar-rak',
+      heading: 'O que registrar em uma ocorrência com sistema RAK',
+      paragraphs: [
+        'Fotografe a tela do controlador com os alarmes ativos e o histórico, anote pressões e temperaturas exibidas, quais compressores estão ligados e o horário da leitura. Informe também quais balcões, ilhas ou câmaras estão fora da temperatura e se há mercadoria perecível em risco, para a equipe priorizar a triagem pelo WhatsApp (47) 3305-9452.',
+        'Não resete alarmes repetidamente, não force a partida de compressor que desarma a proteção e não altere parâmetros do controlador sem orientação técnica. O histórico de alarmes é a principal pista para distinguir falha de sensor, problema de condensação, falta de fluido ou defeito mecânico em um dos compressores — apagar o registro atrasa o conserto e pode agravar o dano.',
+      ],
+      list: [
+        'Foto da tela do controlador, com alarmes ativos e histórico',
+        'Pressões e temperaturas exibidas, com o horário da leitura',
+        'Quais compressores estão ligados, parados ou desarmando',
+        'Quais balcões, ilhas ou câmaras estão fora da temperatura',
+        'Nível de óleo nos visores e qualquer vazamento visível',
+        'Se há mercadoria perecível em risco e o volume aproximado',
+      ],
+    },
+    {
+      id: 'manutencao-preventiva-rak',
+      heading: 'Manutenção preventiva de sistema RAK na prática',
+      paragraphs: [
+        'A preventiva de um RAK combina casa de máquinas e loja: limpeza e conferência do condensador e dos ventiladores, aperto e inspeção elétrica, leitura de pressões, temperaturas e corrente de cada compressor, nível e estado do óleo, testes de proteções e alarmes, além da conferência de controladores, sensores e vedações nos equipamentos atendidos pela central.',
+        'Para supermercados, atacadistas e distribuidoras de Penha e da região, o plano e a frequência são combinados conforme o porte da central, o volume movimentado e o histórico de falhas, com janelas de visita nos horários de menor movimento. Disponibilidade, condições de orçamento, peças e garantia são confirmadas diretamente com a equipe para cada instalação — esta página não publica preços nem prazos, porque tudo depende da configuração real do sistema.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração faz manutenção em sistema RAK em Penha e região?', answer: 'Sim. Sistema RAK está entre os serviços da BC para refrigeração comercial e industrial, com atendimento a partir da sede no Centro de Penha. Envie fotos do controlador e dos alarmes pelo WhatsApp (47) 3305-9452 para a triagem inicial.' },
+    { question: 'O que significa o alarme do controlador do rack de compressores?', answer: 'O alarme indica que algum parâmetro saiu do padrão programado — pressão, temperatura, falha de compressor ou proteção elétrica, por exemplo. Fotografe a tela e o histórico antes de qualquer reset e informe a equipe: o código e o contexto orientam o diagnóstico.' },
+    { question: 'Um compressor do RAK parou. A loja pode continuar vendendo?', answer: 'Em muitos casos a central continua operando com os demais compressores, mas perde reserva para os horários de pico e para os dias mais quentes. Trate como prioridade: registre o alarme, confira se algum equipamento da loja está subindo de temperatura e chame a avaliação técnica.' },
+    { question: 'Por que a conta de energia do supermercado subiu junto com problemas de frio?', answer: 'Condensador sujo, compressor com baixo rendimento, falta de fluido ou vedação ruim fazem a central trabalhar mais tempo para entregar o mesmo frio. É um sinal clássico de que a preventiva ou um diagnóstico estão atrasados — vale registrar consumo e temperaturas para a avaliação.' },
+    { question: 'Quais informações agilizam o orçamento do sistema RAK?', answer: 'Fotos do controlador e dos alarmes, pressões e temperaturas com horário, quantos compressores o rack tem e quais estão parados, e quais equipamentos da loja estão fora da temperatura. Com isso a equipe faz a triagem e confirma as condições do atendimento.' },
+  ],
+  related: [
+    { to: '/sistema-rak', label: 'Sistema RAK — página do serviço' },
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica — página do serviço' },
+    { to: '/servicos/walk-in-cooler', label: 'Walk-in cooler — página do serviço' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica em Penha' },
+    { to: '/blog/beer-cave-walk-in-cooler-penha-sc-bares-mercados', label: 'Beer cave e walk-in cooler em Penha' },
+  ],
+  date: '2026-12-18',
+  waText: 'Olá! Temos um sistema RAK em Penha ou região e li o guia no site da BC Refrigeração. Podem me ajudar com uma avaliação?',
+};
+
+export function BlogBeerCaveWalkInPage() { return <ArticlePage data={beerCaveWalkIn} />; }
+export function BlogSistemaRakPage() { return <ArticlePage data={sistemaRak} />; }

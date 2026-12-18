@@ -22,7 +22,7 @@ import { MaquinaSorvetePage } from './pages/MaquinaSorvetePage';
 import { ChopeirasPage } from './pages/ChopeirasPage';
 import { SistemaRakPage } from './pages/SistemaRakPage';
 import { HistoriaTransporteRefrigerado } from './pages/HistoriaTransporteRefrigerado';
-import { BlogGeladeiraNaoGelaPage, BlogManutencaoCamaraPage, BlogArCondicionadoPenhaPage, BlogContainerReeferAlarmePage, BlogLavaSecaNaoSecaPage, BlogMaquinaGeloComerciosPage, BlogGeladeiraComercialPage, BlogChopeiraBaresPage, BlogPicarrasBarraVelhaPage, BlogNavegantesItajaiPage } from './pages/BlogRefrigeracaoPenha';
+import { BlogGeladeiraNaoGelaPage, BlogManutencaoCamaraPage, BlogArCondicionadoPenhaPage, BlogContainerReeferAlarmePage, BlogLavaSecaNaoSecaPage, BlogMaquinaGeloComerciosPage, BlogGeladeiraComercialPage, BlogChopeiraBaresPage, BlogPicarrasBarraVelhaPage, BlogNavegantesItajaiPage, BlogBeerCaveWalkInPage, BlogSistemaRakPage } from './pages/BlogRefrigeracaoPenha';
 import { FloatingUtilities } from './components/FloatingUtilities';
 
 // Simple helper to scroll to top on every navigation transition
@@ -71,6 +71,8 @@ export function AppContent() {
               <Route path="/blog/chopeira-nao-gela-bares-penha-sc-temporada" element={<BlogChopeiraBaresPage />} />
               <Route path="/blog/refrigeracao-balneario-picarras-barra-velha-sc" element={<BlogPicarrasBarraVelhaPage />} />
               <Route path="/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto" element={<BlogNavegantesItajaiPage />} />
+              <Route path="/blog/beer-cave-walk-in-cooler-penha-sc-bares-mercados" element={<BlogBeerCaveWalkInPage />} />
+              <Route path="/blog/sistema-rak-refrigeracao-industrial-penha-sc" element={<BlogSistemaRakPage />} />
               {/* Refrigeração Comercial e Industrial Routes */}
               <Route path="/maquina-de-gelo-comercial-industrial" element={<MaquinaGeloPage />} />
               <Route path="/maquina-de-gelo-comercial-industrial/" element={<MaquinaGeloPage />} />
