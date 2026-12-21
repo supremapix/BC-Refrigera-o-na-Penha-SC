@@ -926,3 +926,148 @@ const sistemaRak: ArticleData = {
 
 export function BlogBeerCaveWalkInPage() { return <ArticlePage data={beerCaveWalkIn} />; }
 export function BlogSistemaRakPage() { return <ArticlePage data={sistemaRak} />; }
+
+const lojaPecasPenha: ArticleData = {
+  path: '/blog/loja-de-pecas-refrigeracao-penha-sc',
+  title: 'Loja de peças de refrigeração em Penha SC: peças para geladeira, ar-condicionado e câmara frigorífica',
+  description: 'Procurando peça de refrigeração em Penha? Como identificar a peça certa pelo modelo e número de série, quando a troca resolve e quando precisa de diagnóstico técnico antes de comprar.',
+  imagePath: '/loja-de-pecas-refrigeracao-penha.svg',
+  ogImagePath: '/og-loja-de-pecas-refrigeracao-penha.jpg',
+  imageAlt: 'Prateleiras de uma loja de peças de refrigeração com compressores, ventiladores e controladores organizados em Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Loja de peças • Penha — SC',
+  h1: 'Loja de peças de refrigeração em Penha',
+  lead: 'Outras pessoas pesquisaram por loja de peças de refrigeração em Penha, peça para geladeira, peça para ar-condicionado e peça para câmara frigorífica. Este guia reúne como identificar a peça certa e quando a troca resolve — e quando o diagnóstico vem antes da compra.',
+  intro: 'Comprar a peça errada é o prejuízo mais comum de quem tenta resolver sozinho um problema de refrigeração: o modelo parece igual, o encaixe quase serve, mas a especificação é outra e o equipamento continua falhando — às vezes com um dano novo. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, trabalha com loja de peças de refrigeração e atendimento técnico para geladeiras, ar-condicionado, câmaras frigoríficas e equipamentos comerciais da cidade e da região. Este guia explica como identificar a peça certa pelo modelo e pelo número de série, quais informações levar à loja e em que situações a troca simples resolve — e em quais o diagnóstico técnico precisa vir antes, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'pecas-mais-procuradas',
+      heading: 'Peças mais procuradas: geladeira, ar-condicionado e câmara frigorífica',
+      paragraphs: [
+        'Para geladeiras e refrigeradores comerciais, a procura maior é por borracha de vedação da porta, termostato ou sensor de temperatura, ventilador do evaporador, resistência de degelo, timer, protetor térmico e relé de partida. São itens que desgastam com o uso e com as aberturas constantes da porta, principalmente em comércios.',
+        'Para ar-condicionado, entram capacitor, controle remoto e placa receptora, sensor de temperatura, ventilador da condensadora e peças de dreno. Para câmara frigorífica, beer cave e walk-in cooler, as peças críticas são controlador eletrônico, evaporador e ventiladores, borrachas e dobradiças de porta, resistência de dreno e componentes do quadro elétrico. Em todos os casos, a peça certa depende do modelo exato do equipamento — marca sozinha não basta.',
+      ],
+    },
+    {
+      id: 'identificar-peca-certa',
+      heading: 'Como identificar a peça certa: modelo, número de série e foto da etiqueta',
+      paragraphs: [
+        'A identificação começa pela etiqueta do equipamento: fotografe a placa com marca, modelo completo e número de série. Em geladeiras, ela costuma ficar na parede interna lateral ou atrás do equipamento; em ar-condicionado, na lateral da evaporadora e da condensadora; em câmaras e equipamentos comerciais, no quadro, no evaporador ou junto ao compressor. Anote também a tensão (110 V ou 220 V) e, quando a peça antiga existir, leve a peça ou uma foto nítida dela, com os conectores visíveis.',
+        'Com modelo e série, a loja confere a especificação original: potência e rotação de ventiladores, faixa do termostato ou do sensor, capacidade do capacitor, medidas da borracha de porta e compatibilidade do controlador. Esse cuidado evita a troca por uma peça parecida que trabalha fora do padrão, força o compressor e derruba o rendimento do equipamento inteiro.',
+      ],
+      list: [
+        'Foto da etiqueta com marca, modelo completo e número de série',
+        'Tensão do equipamento: 110 V ou 220 V',
+        'Foto nítida da peça antiga, com conectores e terminais visíveis',
+        'Medidas quando for borracha de porta, dobradiça ou prateleira',
+        'Sintoma do equipamento: o que ele faz ou deixou de fazer',
+        'Foto do controlador ou do código de erro, quando houver visor',
+      ],
+    },
+    {
+      id: 'quando-troca-resolve',
+      heading: 'Quando a troca da peça resolve — e quando é sintoma de outro defeito',
+      paragraphs: [
+        'A troca direta costuma resolver quando a peça é de desgaste e o restante do conjunto está são: borracha de porta ressecada com o compressor trabalhando normal, controle remoto ou capacitor com defeito confirmado, ventilador ruidoso com folga no eixo e resistência de degelo aberta em geladeira que acumula gelo no evaporador.',
+        'Já quando a mesma peça queima repetidas vezes, o problema quase nunca está nela: relé e protetor queimando em sequência apontam compressor em fim de vida ou falha elétrica; capacitor estourando de novo pede conferência de tensão e do motor; sensor trocado sem a temperatura voltar ao normal pode indicar falta de fluido, condensador sujo ou controlador com defeito. Nesses casos, comprar outra peça igual só repete o gasto — o caminho é o diagnóstico.',
+      ],
+    },
+    {
+      id: 'diagnostico-antes-compra',
+      heading: 'Diagnóstico antes da compra: como pedir ajuda à BC em Penha',
+      paragraphs: [
+        'Na dúvida entre trocar a peça ou chamar o técnico, envie pelo WhatsApp (47) 3305-9452 a foto da etiqueta do equipamento, a foto da peça suspeita, o sintoma exato e desde quando ele aparece. Com essas informações, a equipe orienta se é caso de peça, de visita técnica ou dos dois, e confirma disponibilidade e condições diretamente no contato — esta página não publica preços nem prazos, porque a peça e o serviço dependem do modelo real do equipamento.',
+        'Quem está no Centro de Penha ou passa pela região pode usar a sede na Av. Antônio J. Tavares, 90 como referência de atendimento. Para equipamentos comerciais — câmara frigorífica, expositor, beer cave e sistema RAK — o ideal é registrar também as temperaturas de trabalho e qualquer alarme do controlador antes de desligar o equipamento, porque esse histórico orienta a escolha da peça e evita trocas por tentativa.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração vende peças de refrigeração em Penha?', answer: 'Sim. A BC trabalha com loja de peças de refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha, para geladeiras, ar-condicionado, câmaras frigoríficas e equipamentos comerciais. Envie o modelo do equipamento pelo WhatsApp (47) 3305-9452 para conferir a peça certa.' },
+    { question: 'Como saber qual é a peça certa para minha geladeira?', answer: 'Fotografe a etiqueta com marca, modelo completo e número de série, anote a tensão e, se possível, fotografe a peça antiga com os conectores visíveis. Com esses dados a loja confere a especificação original e evita a troca por uma peça apenas parecida.' },
+    { question: 'Troquei a peça e o defeito voltou. O que pode ser?', answer: 'Quando a mesma peça falha de novo em pouco tempo, a causa costuma estar em outro ponto: compressor com baixo rendimento, falha elétrica, falta de fluido ou controlador com defeito, por exemplo. Nesse caso o recomendado é o diagnóstico técnico antes de comprar outra peça.' },
+    { question: 'Vocês têm peças para ar-condicionado e câmara frigorífica?', answer: 'A procura por peças de ar-condicionado (capacitor, sensores, ventiladores, controles) e de câmara frigorífica (controladores, evaporadores, vedações e dobradiças) faz parte da rotina da loja. A disponibilidade é confirmada pelo WhatsApp (47) 3305-9452 a partir do modelo e do número de série do equipamento.' },
+    { question: 'Preciso levar a peça antiga à loja?', answer: 'Ajuda muito. A peça antiga, ou uma foto nítida dela com medidas e conectores, acelera a identificação e reduz o risco de erro, principalmente em borrachas de porta, ventiladores, termostatos e controladores de modelos mais antigos.' },
+  ],
+  related: [
+    { to: '/servicos/loja-de-pecas', label: 'Loja de peças — página do serviço' },
+    { to: '/blog/geladeira-nao-gela-penha-sc-o-que-fazer', label: 'Geladeira não gela em Penha: o que fazer' },
+    { to: '/blog/conserto-instalacao-limpeza-ar-condicionado-penha-sc', label: 'Conserto, instalação e limpeza de ar-condicionado em Penha' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica em Penha' },
+    { to: '/blog/beer-cave-walk-in-cooler-penha-sc-bares-mercados', label: 'Beer cave e walk-in cooler em Penha' },
+  ],
+  date: '2026-12-21',
+  waText: 'Olá! Procuro uma peça de refrigeração em Penha e li o guia no site da BC Refrigeração. Podem me ajudar a identificar a peça certa?',
+};
+
+const bairrosPenha: ArticleData = {
+  path: '/blog/refrigeracao-bairros-penha-sc-centro-armacao-praia-alegre',
+  title: 'Refrigeração nos bairros de Penha SC: Centro, Armação, Praia Alegre, Santa Lídia, Gravatá e região da orla',
+  description: 'Como a refrigeração muda em cada bairro de Penha: comércio no Centro, casas de veraneio e temporada na Armação, na Praia Alegre e no Gravatá, e o efeito da maresia nos equipamentos da orla.',
+  imagePath: '/refrigeracao-bairros-penha.svg',
+  ogImagePath: '/og-refrigeracao-bairros-penha.jpg',
+  imageAlt: 'Vista de rua de bairro litorâneo de Penha com comércios e casas, técnico de refrigeração ao lado de uma condensadora, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Bairros de Penha • Penha — SC',
+  h1: 'Refrigeração nos bairros de Penha: o que muda em cada um',
+  lead: 'Outras pessoas pesquisaram por refrigeração no Centro de Penha, conserto de geladeira na Armação, ar-condicionado na Praia Alegre e atendimento no Gravatá e na Santa Lídia. Este guia diferencia os bairros atendidos e o que observar em cada um.',
+  intro: 'Penha tem realidades bem diferentes a poucos quilômetros de distância: o comércio movimentado no Centro, as casas de veraneio e pousadas na Armação e na Praia Alegre, os moradores fixos na Santa Lídia e no São Cristóvão e a orla extensa do Gravatá à Praia Vermelha. Cada realidade pede um cuidado próprio com geladeiras, ar-condicionado, câmaras frigoríficas e equipamentos comerciais — e a maresia do litoral cobra o mesmo preço em todos os endereços próximos do mar. A BC Refrigeração tem sede na Av. Antônio J. Tavares, 90, no Centro de Penha, e atende os bairros listados no site. Este guia diferencia os principais bairros, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'centro-santa-lidia-sao-cristovao',
+      heading: 'No Centro, na Santa Lídia e no São Cristóvão: comércio e rotina de quem mora em Penha',
+      paragraphs: [
+        'No Centro concentra-se o comércio que não pode parar: mercados, padarias, açougues, restaurantes e lojas dependem de expositores, câmaras frigoríficas, beer caves e balcões refrigerados trabalhando todos os dias. Aqui, a prioridade é a manutenção preventiva fora do horário de pico e a resposta rápida quando um expositor ou uma câmara ameaça o estoque — o sintoma registrado cedo, com temperatura e horário, faz diferença no diagnóstico.',
+        'Na Santa Lídia e no São Cristóvão, bairros de moradores fixos, a demanda típica é residencial e de pequenos comércios de bairro: geladeira que não gela, lava e seca com defeito, ar-condicionado para instalar ou limpar antes do verão. Como são equipamentos de uso contínuo o ano inteiro, o desgaste aparece de forma gradual — borracha de porta, ventilador e condensador sujo são os achados mais comuns nas visitas.',
+      ],
+    },
+    {
+      id: 'armacao-praia-alegre-gravata',
+      heading: 'Na Armação, na Praia Alegre e no Gravatá: veraneio, temporada e casa fechada',
+      paragraphs: [
+        'Na Armação, na Praia Alegre e no Gravatá, grande parte dos imóveis é de veraneio, aluguel de temporada e pousadas. O problema clássico é o equipamento que ficou meses desligado ou fechado: geladeira com borracha deformada e cheiro interno, ar-condicionado com filtro e serpentina carregados, condensadora com ninho ou oxidação e máquina de lavar parada que volta a funcionar com vazamento. A revisão antes da temporada — limpeza, vedação, testes de partida e conferência elétrica — evita descobrir o defeito com a casa cheia.',
+        'Para pousadas, bares e restaurantes da orla, a temporada concentra o ano inteiro em poucas semanas: chopeiras, máquinas de gelo, expositores e câmaras trabalham no limite. Quem revisa em novembro e dezembro, fora do pico, chega a janeiro com o equipamento conferido e com as peças de desgaste já trocadas, em vez de entrar na fila de emergência do verão.',
+      ],
+    },
+    {
+      id: 'orla-maresia-praias',
+      heading: 'Na Praia Grande, na Praia do Quilombo, na Praia da Saudade, na Praia Vermelha, na Ponta da Vigia e em Nossa Senhora de Fátima: maresia e salitre',
+      paragraphs: [
+        'Nos endereços mais próximos do mar — Praia Grande, Praia do Quilombo, Praia da Saudade, Praia Vermelha, Ponta da Vigia e também em Nossa Senhora de Fátima — o salitre acelera a oxidação de condensadoras de ar-condicionado, gabinetes, dobradiças e partes elétricas expostas. A corrosão começa discreta, em parafusos e na serpentina, e quando aparece no desempenho o dano já avançou.',
+        'Os cuidados que mais prolongam a vida útil nesses bairros são a limpeza periódica da condensadora com água, a conferência de terminais e conectores, a proteção do equipamento contra respingo direto e a inspeção anual de gabinete e serpentina. No Sertãozinho, de perfil mais afastado da orla, a maresia pesa menos, mas o calor e a poeira de estrada pedem a mesma atenção com condensador limpo e ventilação livre ao redor do equipamento.',
+      ],
+      list: [
+        'Limpeza periódica da condensadora exposta ao salitre',
+        'Conferência de terminais, conectores e partes elétricas oxidadas',
+        'Borracha de porta e vedação revisadas em casas de veraneio',
+        'Revisão de geladeira e ar-condicionado antes da temporada',
+        'Temperaturas e alarmes registrados em comércios da orla',
+        'Ventilação livre ao redor de condensadoras e câmaras',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-bairro',
+      heading: 'Como pedir atendimento no seu bairro em Penha',
+      paragraphs: [
+        'Para qualquer bairro de Penha, o pedido começa igual: pelo WhatsApp (47) 3305-9452, envie o bairro, o tipo de equipamento, a marca e o modelo quando houver, o sintoma e desde quando ele aparece, com foto da etiqueta ou do controlador quando possível. Em casas de temporada, avise se o imóvel está fechado e há quanto tempo o equipamento ficou parado — essa informação muda a preparação da visita.',
+        'A sede da BC fica na Av. Antônio J. Tavares, 90, no Centro de Penha, e o atendimento aos bairros da cidade e às cidades da região listadas no site é confirmado diretamente no contato, conforme a agenda e o tipo de serviço. Disponibilidade, condições de orçamento, peças e garantia são confirmadas pela equipe para cada endereço — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende todos os bairros de Penha?', answer: 'A BC atende os bairros de Penha listados no site — Centro, Armação, Praia Alegre, Santa Lídia, Gravatá, São Cristóvão, Nossa Senhora de Fátima, Ponta da Vigia, Praia da Saudade, Praia do Quilombo, Praia Grande, Praia Vermelha e Sertãozinho — a partir da sede no Centro. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Casa de veraneio na Armação ou na Praia Alegre: o que revisar antes da temporada?', answer: 'Geladeira (borracha, partida e temperatura após meses parada), ar-condicionado (filtros, serpentina, dreno e condensadora), máquina de lavar e equipamentos do comércio, como expositores e máquinas de gelo. A revisão antes do pico evita descobrir o defeito com a casa ou a pousada cheia.' },
+    { question: 'A maresia de Penha estraga ar-condicionado e geladeira mais rápido?', answer: 'Sim. Nos endereços próximos do mar, o salitre acelera a oxidação de condensadoras, serpentinas, gabinetes e partes elétricas. Limpeza periódica da condensadora, conferência de terminais e inspeção anual prolongam a vida útil do equipamento.' },
+    { question: 'Comércio no Centro de Penha: como evitar parar na temporada?', answer: 'Com manutenção preventiva fora do horário de pico, registro de temperaturas dos expositores e câmaras e atenção a sinais precoces, como temperatura subindo aos poucos e porta sem vedar. Sintoma registrado cedo facilita o diagnóstico e reduz o risco de perda de estoque.' },
+    { question: 'Como peço atendimento para o meu bairro?', answer: 'Pelo WhatsApp (47) 3305-9452, informe o bairro, o tipo de equipamento, marca e modelo quando houver, o sintoma e desde quando aparece. Em casas de temporada, avise há quanto tempo o equipamento ficou parado.' },
+  ],
+  related: [
+    { to: '/refrigeracao/penha/centro', label: 'Refrigeração no Centro de Penha' },
+    { to: '/refrigeracao/penha/armacao', label: 'Refrigeração na Armação, em Penha' },
+    { to: '/refrigeracao/penha/praia-alegre', label: 'Refrigeração na Praia Alegre, em Penha' },
+    { to: '/refrigeracao/penha/gravata', label: 'Refrigeração no Gravatá, em Penha' },
+    { to: '/blog/refrigeracao-balneario-picarras-barra-velha-sc', label: 'Refrigeração em Balneário Piçarras e Barra Velha' },
+  ],
+  date: '2026-12-21',
+  waText: 'Olá! Moro em um bairro de Penha e li o guia de refrigeração por bairros no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+export function BlogLojaPecasPage() { return <ArticlePage data={lojaPecasPenha} />; }
+export function BlogBairrosPenhaPage() { return <ArticlePage data={bairrosPenha} />; }
