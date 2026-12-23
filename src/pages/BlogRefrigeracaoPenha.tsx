@@ -1071,3 +1071,148 @@ const bairrosPenha: ArticleData = {
 
 export function BlogLojaPecasPage() { return <ArticlePage data={lojaPecasPenha} />; }
 export function BlogBairrosPenhaPage() { return <ArticlePage data={bairrosPenha} />; }
+
+const camaraTemperatura: ArticleData = {
+  path: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar',
+  title: 'Câmara frigorífica com temperatura subindo em Penha SC: o que verificar antes de chamar o técnico',
+  description: 'A temperatura da câmara frigorífica subiu em Penha? O que registrar (controlador, alarmes, horários), o que conferir sem abrir o equipamento e quando vira emergência para não perder o estoque.',
+  imagePath: '/camara-frigorifica-temperatura-penha.svg',
+  ogImagePath: '/og-camara-frigorifica-temperatura-penha.jpg',
+  imageAlt: 'Técnico conferindo o controlador de temperatura de uma câmara frigorífica comercial aberta com prateleiras abastecidas, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Câmara frigorífica • Penha — SC',
+  h1: 'Câmara frigorífica com a temperatura subindo: o que verificar',
+  lead: 'Outras pessoas pesquisaram por câmara frigorífica que não gela, temperatura da câmara subindo, câmara fria perdendo temperatura e alarme de temperatura alta. Este guia reúne o que registrar e conferir antes de chamar o técnico em Penha.',
+  intro: 'Quando a temperatura de uma câmara frigorífica começa a subir, cada hora conta para o estoque de mercados, açougues, restaurantes, distribuidoras e peixarias de Penha e da região. Mas sair abrindo portas, mexendo no controlador ou desligando e religando o equipamento sem registro costuma apagar justamente as informações que aceleram o diagnóstico. A BC Refrigeração, com sede na Av. Antônio J. Tavares, 90, no Centro de Penha, atende câmaras frigoríficas, walk-in coolers e beer caves da cidade e da região. Este guia explica o que registrar, o que pode ser conferido com segurança por fora do equipamento e em que ponto a situação vira emergência, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'registrar-controlador-alarme',
+      heading: 'Primeiro, registre: controlador, alarmes, horários e temperatura real',
+      paragraphs: [
+        'Fotografe o controlador eletrônico mostrando a temperatura atual e qualquer código de alarme ou mensagem. Anote o horário em que a subida foi percebida, a temperatura que a câmara deveria manter (resfriados ou congelados) e a última temperatura normal de que a equipe se lembra. Se houver termômetro independente dentro da câmara, compare os dois valores: divergência grande pode indicar sensor descalibrado, e não necessariamente falha de refrigeração.',
+        'Registre também o que aconteceu nas horas anteriores: houve queda de energia, porta esquecida aberta, abastecimento grande de mercadoria quente, degelo recente ou limpeza com a câmara ligada? Esses fatos mudam completamente a hipótese do técnico — uma câmara que recebeu carga quente sobe de temperatura por horas sem ter defeito nenhum, enquanto uma subida sem causa aparente pede investigação de fluido, compressor, ventiladores ou parte elétrica.',
+      ],
+      list: [
+        'Foto do controlador com temperatura e código de alarme, se houver',
+        'Horário da percepção e temperatura esperada da câmara',
+        'Temperatura de um termômetro independente, se houver',
+        'Queda de energia, porta aberta ou carga quente recente',
+        'Ruídos novos, gelo visível no evaporador ou ventilador parado',
+        'Última manutenção e última vez em que a temperatura esteve normal',
+      ],
+    },
+    {
+      id: 'conferir-sem-abrir',
+      heading: 'O que conferir sem abrir o equipamento: porta, vedação, gelo e ventilação',
+      paragraphs: [
+        'Confira a porta e a vedação: borracha rasgada, dobradiça empenada, cortina de PVC faltando ou porta que não fecha por completo deixam o ar frio escapar o dia inteiro e são causa frequente de temperatura subindo aos poucos. Passe a mão ao redor da porta fechada e sinta vazamento de frio; em câmaras de congelados, gelo acumulado ao redor da porta é sinal clássico de entrada de ar úmido.',
+        'Olhe, sem desmontar nada, se os ventiladores do evaporador estão girando, se há bloqueio de gelo visível nas aletas e se as caixas estocadas não estão tampando a saída de ar frio. Do lado de fora, verifique se a unidade condensadora está com a área ao redor livre e sem sujeira aparente na grade. Não force degelo com água quente, não bata no gelo do evaporador e não altere os parâmetros do controlador: ajuste errado mascara o defeito e pode derrubar a temperatura do estoque inteiro.',
+      ],
+    },
+    {
+      id: 'causas-frequentes',
+      heading: 'Causas frequentes de temperatura subindo em câmara frigorífica',
+      paragraphs: [
+        'Entre as causas técnicas mais comuns estão falta ou vazamento de fluido refrigerante, condensador sujo que não troca calor, ventilador do evaporador ou da condensadora com defeito, resistência ou ciclo de degelo falhando (o evaporador bloqueia de gelo e para de gelar), compressor com baixo rendimento, falha elétrica e sensor ou controlador com defeito. Cada uma tem um sintoma típico: gelo excessivo aponta para degelo ou vedação; subida rápida após queda de energia pede conferência elétrica e de partida; subida lenta ao longo de dias sugere condensador sujo, vazamento pequeno ou compressor cansado.',
+        'Por isso o diagnóstico combina os registros do controlador com medições no local. Trocar peças por tentativa em câmara frigorífica é especialmente caro, porque enquanto se testa uma hipótese o estoque continua aquecendo. Com o histórico registrado — horários, temperaturas, alarmes e eventos — o técnico já chega com as hipóteses ordenadas e os instrumentos certos.',
+      ],
+    },
+    {
+      id: 'quando-emergencia-estoque',
+      heading: 'Quando vira emergência: protegendo o estoque em Penha e na região',
+      paragraphs: [
+        'Se a temperatura continua subindo mesmo com porta e vedação conferidas, se o controlador está em alarme ou se a câmara é de congelados e já se aproxima da faixa de risco do produto, trate como emergência: reduza ao mínimo as aberturas de porta, não desligue o equipamento por conta própria sem orientação e chame a BC pelo WhatsApp (47) 3305-9452 enviando as fotos e anotações deste guia. A BC mantém emergências 24h via WhatsApp e a sede fica na Av. Antônio J. Tavares, 90, no Centro de Penha.',
+        'Enquanto aguarda, organize o que puder ser transferido para outra câmara ou freezer do estabelecimento, começando pelos itens mais sensíveis, e mantenha o registro de temperaturas — ele vale tanto para o diagnóstico quanto para a decisão sobre o estoque. Condições de atendimento, deslocamento e orçamento são confirmados diretamente no contato para cada caso; esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A temperatura da minha câmara frigorífica subiu. O que faço primeiro?', answer: 'Fotografe o controlador com a temperatura e o alarme, anote o horário e a temperatura esperada, confira porta, borracha de vedação e gelo visível no evaporador, e reduza as aberturas de porta. Com esses registros, chame a BC pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Posso mexer nos parâmetros do controlador para tentar baixar a temperatura?', answer: 'Não é recomendado. Alterar parâmetros sem diagnóstico mascara o defeito, pode forçar o compressor e ainda derrubar a temperatura do estoque. Anote os valores exibidos e passe ao técnico.' },
+    { question: 'Câmara com gelo no evaporador é sinal de quê?', answer: 'Geralmente de falha no degelo (resistência, timer ou sensor), de porta vedando mal com entrada de ar úmido ou de ventilador com problema. O gelo bloqueia a passagem do ar e a temperatura sobe mesmo com o compressor trabalhando.' },
+    { question: 'A câmara subiu de temperatura depois de um abastecimento grande. É defeito?', answer: 'Nem sempre. Carga quente em grande volume eleva a temperatura por horas até o sistema recuperar. Se em algumas horas a temperatura não voltar a cair, ou se subir de novo sem nova carga, é hora de chamar o técnico.' },
+    { question: 'A BC atende emergência de câmara frigorífica em Penha?', answer: 'A BC mantém emergências 24h via WhatsApp (47) 3305-9452 e atende câmaras frigoríficas, walk-in coolers e beer caves de Penha e da região a partir da sede na Av. Antônio J. Tavares, 90, no Centro. Envie as fotos do controlador e os horários registrados para agilizar o atendimento.' },
+  ],
+  related: [
+    { to: '/servicos/camara-frigorifica', label: 'Câmara frigorífica — página do serviço' },
+    { to: '/blog/manutencao-preventiva-camara-frigorifica-penha-sc', label: 'Manutenção preventiva de câmara frigorífica em Penha' },
+    { to: '/blog/geladeira-comercial-expositor-mercados-penha-sc', label: 'Geladeira comercial e expositor para mercados em Penha' },
+    { to: '/blog/beer-cave-walk-in-cooler-penha-sc-bares-mercados', label: 'Beer cave e walk-in cooler em Penha' },
+    { to: '/blog/loja-de-pecas-refrigeracao-penha-sc', label: 'Loja de peças de refrigeração em Penha' },
+  ],
+  date: '2026-12-23',
+  waText: 'Olá! A temperatura da minha câmara frigorífica está subindo e li o guia no site da BC Refrigeração. Podem me ajudar?',
+};
+
+const bcItapema: ArticleData = {
+  path: '/blog/refrigeracao-balneario-camboriu-itapema-sc',
+  title: 'Refrigeração em Balneário Camboriú e Itapema SC: hotéis, condomínios, restaurantes e comércios da orla',
+  description: 'Como a refrigeração muda em Balneário Camboriú e Itapema: ar-condicionado de hotéis e condomínios altos, câmaras e expositores de restaurantes e mercados da orla, maresia e revisão antes da temporada.',
+  imagePath: '/refrigeracao-balneario-camboriu-itapema.svg',
+  ogImagePath: '/og-refrigeracao-balneario-camboriu-itapema.jpg',
+  imageAlt: 'Técnico fazendo manutenção em condensadora de ar-condicionado em hotel de frente para o mar no litoral catarinense, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Balneário Camboriú e Itapema • Litoral — SC',
+  h1: 'Refrigeração em Balneário Camboriú e Itapema: o que muda na orla',
+  lead: 'Outras pessoas pesquisaram por refrigeração em Balneário Camboriú, conserto de ar-condicionado em Itapema, câmara frigorífica para restaurante na orla e manutenção para hotéis e condomínios. Este guia diferencia as duas cidades e o que observar em cada uma.',
+  intro: 'Balneário Camboriú e Itapema estão entre as cidades atendidas pela BC Refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — e têm um perfil bem diferente do de Penha: prédios altos e condomínios de temporada em Balneário Camboriú, hotéis e pousadas nas duas cidades, restaurantes, mercados e comércios de orla que trabalham no limite no verão. A maresia é intensa, a ocupação explode na temporada e um ar-condicionado ou uma câmara parando em janeiro custa muito mais caro do que a revisão de novembro. Este guia diferencia as demandas das duas cidades, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'balneario-camboriu-predios-hoteis',
+      heading: 'Em Balneário Camboriú: condomínios altos, hotéis e ar-condicionado em escala',
+      paragraphs: [
+        'Em Balneário Camboriú, a demanda característica é a de escala vertical: condomínios residenciais altos com dezenas de condensadoras, hotéis e flats com ar-condicionado em todos os quartos e áreas comuns climatizadas o ano inteiro. Aqui, o trabalho é de manutenção programada — limpeza e higienização de splits, conferência de drenos para não pingar em fachadas e sacadas, troca programada de capacitores e sensores e PMOC para ambientes de uso coletivo, conforme a exigência aplicável a cada estabelecimento.',
+        'O erro mais comum em prédio alto é tratar cada aparelho como caso isolado quando vários apresentam o mesmo sintoma: drenos entupidos em sequência, condensadoras sofrendo com o mesmo acúmulo de salitre ou quedas de tensão do condomínio queimando placas. Um olhar de conjunto, com histórico por torre e por andar, resolve a causa em vez de repetir visitas aparelho por aparelho.',
+      ],
+    },
+    {
+      id: 'itapema-pousadas-temporada',
+      heading: 'Em Itapema: pousadas, casas de temporada e comércio que acorda no verão',
+      paragraphs: [
+        'Em Itapema, o perfil mistura moradores fixos, pousadas, casas e apartamentos de temporada e um comércio de bairro que ganha outro ritmo no verão, incluindo a Meia Praia e o Centro. O problema clássico é o imóvel que ficou fechado por meses: ar-condicionado com filtro e serpentina carregados e cheiro ao ligar, geladeira com borracha deformada, condensadora oxidada ou com ninho e máquina de lavar parada voltando a funcionar com vazamento.',
+        'Para pousadas e locadores de temporada, a revisão completa antes do verão — ar-condicionado, geladeiras, freezers e máquinas de lavar de cada unidade — evita a avaliação negativa do hóspede que chegou e encontrou o quarto sem gelar. Quem deixa para janeiro disputa a agenda de emergência com a cidade inteira.',
+      ],
+      list: [
+        'Limpeza e higienização de ar-condicionado antes da temporada',
+        'Conferência de drenos em sacadas e fachadas de prédios altos',
+        'Revisão de geladeiras e freezers de imóveis fechados por meses',
+        'Limpeza de condensadoras expostas ao salitre da orla',
+        'Câmaras e expositores de restaurantes e mercados conferidos antes do pico',
+        'Histórico de manutenção por unidade em condomínios e hotéis',
+      ],
+    },
+    {
+      id: 'restaurantes-mercados-orla',
+      heading: 'Restaurantes, mercados e comércios da orla: câmaras, expositores e máquinas de gelo',
+      paragraphs: [
+        'Nas duas cidades, restaurantes, peixarias, mercados e lojas de conveniência da orla dependem de câmaras frigoríficas, expositores, beer caves, máquinas de gelo e chopeiras trabalhando sem folga na temporada. O planejamento que funciona é o de revisar no fim da primavera: vedação de portas, limpeza de condensadores, conferência de controladores e temperaturas registradas em horário de pico, com as peças de desgaste identificadas antes que falhem.',
+        'Máquina de gelo merece atenção própria: é o equipamento que mais sofre com água, calor e uso contínuo no verão, e a produção que cai aos poucos costuma ser percebida só quando a demanda dobra. Limpeza higiênica, conferência do ciclo e do nível de produção fazem parte da mesma revisão dos demais equipamentos frios do estabelecimento.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-bc-itapema',
+      heading: 'Como pedir atendimento em Balneário Camboriú e Itapema',
+      paragraphs: [
+        'Para condomínios, hotéis, pousadas e comércios, o pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade, o tipo de estabelecimento, quantos equipamentos são e o sintoma ou o objetivo (revisão de temporada, PMOC, conserto pontual). Para residências e imóveis de temporada, envie o tipo de equipamento, marca e modelo quando houver, o sintoma e há quanto tempo o imóvel ou o aparelho ficou parado.',
+        'Balneário Camboriú e Itapema fazem parte das cidades atendidas listadas no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço e o deslocamento a partir de Penha. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende Balneário Camboriú e Itapema?', answer: 'Sim. Balneário Camboriú e Itapema estão entre as cidades atendidas listadas no site da BC, a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Condomínio em Balneário Camboriú: vale fazer manutenção programada de ar-condicionado?', answer: 'Vale. Com dezenas de aparelhos, a manutenção programada com histórico por unidade resolve causas repetidas (drenos, salitre nas condensadoras, placas) em vez de repetir consertos isolados, e mantém os ambientes dentro das exigências aplicáveis, como o PMOC quando cabível.' },
+    { question: 'Imóvel de temporada em Itapema fechado por meses: o que revisar?', answer: 'Ar-condicionado (filtros, serpentina, dreno e condensadora), geladeira (borracha, partida e temperatura), freezer e máquina de lavar. A revisão antes da temporada evita descobrir o defeito com o hóspede ou a família já no imóvel.' },
+    { question: 'A maresia de Balneário Camboriú e Itapema prejudica os equipamentos?', answer: 'Sim. O salitre da orla acelera a oxidação de condensadoras, serpentinas, gabinetes e partes elétricas. Limpeza periódica da condensadora, conferência de terminais e inspeção programada prolongam a vida útil, principalmente em prédios de frente para o mar.' },
+    { question: 'Restaurante na orla: quando revisar câmara, expositor e máquina de gelo?', answer: 'No fim da primavera, antes do pico: vedação de portas, condensadores limpos, controladores conferidos e produção da máquina de gelo medida. Na temporada, esses equipamentos trabalham no limite e a agenda de emergência fica disputada.' },
+  ],
+  related: [
+    { to: '/refrigeracao/balneario-camboriu', label: 'Refrigeração em Balneário Camboriú' },
+    { to: '/refrigeracao/itapema', label: 'Refrigeração em Itapema' },
+    { to: '/refrigeracao/porto-belo', label: 'Refrigeração em Porto Belo' },
+    { to: '/refrigeracao/bombinhas', label: 'Refrigeração em Bombinhas' },
+    { to: '/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto', label: 'Refrigeração em Navegantes e Itajaí: porto e aeroporto' },
+  ],
+  date: '2026-12-23',
+  waText: 'Olá! Estou em Balneário Camboriú/Itapema e li o guia de refrigeração no site da BC Refrigeração. Podem me ajudar com um orçamento?',
+};
+
+export function BlogCamaraTemperaturaPage() { return <ArticlePage data={camaraTemperatura} />; }
+export function BlogBcItapemaPage() { return <ArticlePage data={bcItapema} />; }
