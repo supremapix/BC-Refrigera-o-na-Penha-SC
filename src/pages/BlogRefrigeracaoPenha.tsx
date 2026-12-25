@@ -1216,3 +1216,148 @@ const bcItapema: ArticleData = {
 
 export function BlogCamaraTemperaturaPage() { return <ArticlePage data={camaraTemperatura} />; }
 export function BlogBcItapemaPage() { return <ArticlePage data={bcItapema} />; }
+
+const portoBeloBombinhas: ArticleData = {
+  path: '/blog/refrigeracao-porto-belo-bombinhas-sc',
+  title: 'Refrigeração em Porto Belo e Bombinhas SC: pousadas, restaurantes e casas de veraneio',
+  description: 'Como a refrigeração muda em Porto Belo e Bombinhas: pousadas e casas de veraneio, restaurantes e mercados de praia, maresia, imóveis fechados por meses e revisão antes da temporada.',
+  imagePath: '/refrigeracao-porto-belo-bombinhas.svg',
+  ogImagePath: '/og-refrigeracao-porto-belo-bombinhas.jpg',
+  imageAlt: 'Técnico fazendo manutenção em expositor refrigerado de restaurante de praia no litoral catarinense, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Porto Belo e Bombinhas • Litoral — SC',
+  h1: 'Refrigeração em Porto Belo e Bombinhas: veraneio, pousadas e orla',
+  lead: 'Outras pessoas pesquisaram por refrigeração em Porto Belo, conserto de geladeira em Bombinhas, ar-condicionado para pousada e revisão de equipamentos antes da temporada. Este guia diferencia as duas cidades e o que observar em cada uma.',
+  intro: 'Porto Belo e Bombinhas estão entre as cidades atendidas pela BC Refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. São cidades de veraneio intenso: pousadas, casas e apartamentos de temporada, restaurantes, peixarias e mercados de praia que trabalham no limite no verão e ficam meses com movimento baixo no resto do ano. Esse ciclo de abre e fecha é o que mais desgasta geladeiras, freezers, ar-condicionados, expositores e máquinas de gelo — e é o tema deste guia, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'porto-belo-pousadas-marinas',
+      heading: 'Em Porto Belo: pousadas, marinas e comércio da orla',
+      paragraphs: [
+        'Em Porto Belo, a demanda característica mistura pousadas, restaurantes e peixarias da orla, mercados de bairro e imóveis de veraneio. Câmaras frigoríficas e expositores de pescado e bebidas trabalham dobrado na temporada, e a proximidade do mar acelera a oxidação de condensadoras, gabinetes e partes elétricas. A revisão que funciona aqui é a do fim da primavera: limpeza de condensadores, conferência de vedações e controladores e medição de temperaturas em horário de pico.',
+        'Para pousadas, o ponto crítico é a soma de pequenos equipamentos: geladeiras e frigobares de cada quarto, freezer da cozinha, máquina de gelo e ar-condicionado de todas as unidades. Um histórico por unidade, com data e serviço de cada revisão, evita descobrir o defeito justamente com o hóspede no quarto.',
+      ],
+    },
+    {
+      id: 'bombinhas-imoveis-fechados',
+      heading: 'Em Bombinhas: imóveis fechados por meses e a volta na temporada',
+      paragraphs: [
+        'Em Bombinhas, o problema clássico é o imóvel que ficou fechado por meses: ar-condicionado com filtro e serpentina carregados e cheiro ao ligar, geladeira com borracha deformada ou ressecada, condensadora com ninho ou oxidação e máquina de lavar parada voltando a funcionar com vazamento. Ligar tudo na véspera da chegada da família ou dos locatários é o roteiro mais comum de emergência de dezembro e janeiro.',
+        'A revisão preventiva resolve esse roteiro: testar cada equipamento com antecedência, limpar filtros e serpentinas, conferir drenos, borrachas e partidas e registrar temperaturas. O que aparecer de desgaste aparece com tempo de corrigir, fora da disputa de agenda da temporada.',
+      ],
+      list: [
+        'Revisão de geladeiras e freezers de imóveis fechados por meses',
+        'Limpeza e higienização de ar-condicionado antes da temporada',
+        'Conferência de condensadoras expostas ao salitre da orla',
+        'Câmaras e expositores de restaurantes e mercados conferidos antes do pico',
+        'Máquinas de gelo com limpeza e produção medidas antes do verão',
+        'Histórico de manutenção por unidade em pousadas e condomínios',
+      ],
+    },
+    {
+      id: 'maresia-temporada',
+      heading: 'Maresia e temporada: por que o litoral desgasta mais',
+      paragraphs: [
+        'O salitre da orla acelera a oxidação de serpentinas, condensadoras, terminais elétricos e gabinetes. Somado a isso, na temporada os equipamentos trabalham mais horas, com portas abertas mais vezes e ambientes mais quentes — a combinação que transforma um desgaste pequeno em parada total. Limpeza periódica da condensadora, conferência de terminais e inspeção programada são o que separa a manutenção barata do conserto de emergência em janeiro.',
+        'Máquina de gelo merece atenção própria nas duas cidades: sofre com água, calor e uso contínuo, e a produção que cai aos poucos só é percebida quando a demanda dobra. Limpeza higiênica, conferência do ciclo e do nível de produção entram na mesma revisão dos demais equipamentos frios.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-porto-belo-bombinhas',
+      heading: 'Como pedir atendimento em Porto Belo e Bombinhas',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade, se é pousada, comércio ou residência de veraneio, quantos equipamentos são e o sintoma ou o objetivo (revisão de temporada ou conserto pontual). Para imóveis fechados, diga há quanto tempo estão parados e quais equipamentos precisam voltar a funcionar.',
+        'Porto Belo e Bombinhas fazem parte das cidades atendidas listadas no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço e o deslocamento a partir de Penha. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende Porto Belo e Bombinhas?', answer: 'Sim. Porto Belo e Bombinhas estão entre as cidades atendidas listadas no site da BC, a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Casa de veraneio em Bombinhas fechada por meses: o que revisar?', answer: 'Ar-condicionado (filtros, serpentina, dreno e condensadora), geladeira (borracha, partida e temperatura), freezer e máquina de lavar. A revisão antes da temporada evita descobrir o defeito com a família ou os locatários já no imóvel.' },
+    { question: 'Pousada em Porto Belo: vale revisão programada?', answer: 'Vale. Com muitos equipamentos pequenos por unidade, a revisão programada com histórico por quarto resolve desgastes antes da temporada e evita avaliação negativa de hóspede por geladeira ou ar-condicionado com defeito.' },
+    { question: 'A maresia prejudica os equipamentos em Porto Belo e Bombinhas?', answer: 'Sim. O salitre acelera a oxidação de condensadoras, serpentinas, gabinetes e partes elétricas. Limpeza periódica e inspeção programada prolongam a vida útil, principalmente em imóveis de frente para o mar.' },
+    { question: 'Quando revisar câmara, expositor e máquina de gelo de restaurante de praia?', answer: 'No fim da primavera, antes do pico: vedação de portas, condensadores limpos, controladores conferidos e produção da máquina de gelo medida. Na temporada esses equipamentos trabalham no limite.' },
+  ],
+  related: [
+    { to: '/refrigeracao/porto-belo', label: 'Refrigeração em Porto Belo' },
+    { to: '/refrigeracao/bombinhas', label: 'Refrigeração em Bombinhas' },
+    { to: '/blog/refrigeracao-balneario-camboriu-itapema-sc', label: 'Refrigeração em Balneário Camboriú e Itapema' },
+    { to: '/blog/maquina-de-gelo-comercios-penha-sc-temporada', label: 'Máquina de gelo para comércios na temporada' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+  ],
+  date: '2026-12-25',
+  waText: 'Olá! Estou em Porto Belo/Bombinhas e li o guia de refrigeração no site da BC Refrigeração. Podem me ajudar?',
+};
+
+const valeItajai: ArticleData = {
+  path: '/blog/refrigeracao-vale-do-itajai-brusque-gaspar-blumenau-sc',
+  title: 'Refrigeração no Vale do Itajaí SC: Brusque, Gaspar e Blumenau — comércio, indústria e distribuição',
+  description: 'Como a refrigeração muda no Vale do Itajaí: câmaras e expositores do comércio de Brusque, distribuidoras em Gaspar e Blumenau, manutenção programada e o que registrar antes de chamar o técnico.',
+  imagePath: '/refrigeracao-vale-do-itajai.svg',
+  ogImagePath: '/og-refrigeracao-vale-do-itajai.jpg',
+  imageAlt: 'Técnico conferindo o painel de controle de uma câmara frigorífica industrial em centro de distribuição, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Vale do Itajaí • Brusque, Gaspar e Blumenau — SC',
+  h1: 'Refrigeração no Vale do Itajaí: Brusque, Gaspar e Blumenau',
+  lead: 'Outras pessoas pesquisaram por refrigeração em Brusque, câmara frigorífica em Blumenau, manutenção de expositor em Gaspar e conserto comercial no Vale do Itajaí. Este guia diferencia as três cidades e o perfil de cada demanda.',
+  intro: 'Brusque, Gaspar e Blumenau estão entre as cidades atendidas pela BC Refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — com um perfil bem diferente do litoral: comércio forte e turismo de compras em Brusque, distribuidoras e logística ao longo da BR-470 em Gaspar e Blumenau, restaurantes, mercados, hotéis e indústrias nas três cidades. Aqui o frio é ferramenta de trabalho o ano inteiro, não só na temporada, e a parada de uma câmara ou de um expositor aparece direto no faturamento. Este guia diferencia as demandas de cada cidade, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'brusque-comercio-compras',
+      heading: 'Em Brusque: comércio, turismo de compras e expositores no limite',
+      paragraphs: [
+        'Em Brusque, o comércio de vestuário e o turismo de compras movimentam restaurantes, lanchonetes, mercados e lojas de conveniência que dependem de expositores, câmaras frigoríficas, máquinas de gelo e ar-condicionado de salões grandes. O sintoma típico é o expositor que não mantém a temperatura nos dias de maior movimento: porta aberta o tempo todo, condensador sujo e carga de mercadoria acima do ritmo normal.',
+        'A resposta que funciona é manutenção programada fora dos picos de compras: limpeza de condensadores, conferência de vedações, controladores e ventiladores, com temperaturas registradas em horário de movimento real — não de loja vazia.',
+      ],
+    },
+    {
+      id: 'gaspar-blumenau-distribuicao',
+      heading: 'Em Gaspar e Blumenau: distribuidoras, câmaras e frio contínuo',
+      paragraphs: [
+        'Em Gaspar e em Blumenau, a demanda característica é a de distribuição: câmaras frigoríficas e walk-in coolers de distribuidoras de alimentos e bebidas, centros de distribuição ao longo da BR-470 e cozinhas industriais e restaurantes que não param. Nesse perfil, a câmara trabalha 24 horas e qualquer subida de temperatura vira risco de estoque — o registro de controlador, alarmes e horários, como no guia de câmara com temperatura subindo, é o que acelera o diagnóstico.',
+        'Hotéis, cervejarias, restaurantes e eventos em Blumenau somam beer caves, chopeiras e máquinas de gelo à lista, com picos em festas e fins de semana. Revisar vedações, degelos e controladores antes dos períodos de evento é o que evita a emergência no dia de maior movimento.',
+      ],
+      list: [
+        'Câmaras frigoríficas e walk-in coolers de distribuidoras com registro de temperaturas',
+        'Expositores e freezers de mercados e restaurantes conferidos em horário de pico',
+        'Beer caves e chopeiras de bares e cervejarias revisadas antes de eventos',
+        'Ar-condicionado de salões comerciais e ambientes de uso coletivo com PMOC quando aplicável',
+        'Manutenção programada com histórico por equipamento e por unidade',
+        'Atendimento emergencial de câmara com fotos do controlador e horários anotados',
+      ],
+    },
+    {
+      id: 'diferenca-vale-litoral',
+      heading: 'Vale x litoral: o que muda no desgaste dos equipamentos',
+      paragraphs: [
+        'Diferente da orla, no Vale do Itajaí a maresia pesa menos e o uso contínuo pesa mais: câmaras e expositores que nunca desligam acumulam horas de compressor, degelos e aberturas de porta o ano inteiro. O desgaste aparece em ventiladores, resistências de degelo, borrachas de vedação e condensadores sujos por poeira de galpão e de rua — menos oxidação salina, mais fadiga de uso.',
+        'Por isso, no Vale, o calendário de manutenção preventiva manda mais do que a estação do ano: intervalos regulares por equipamento, com limpeza, medições e troca programada de itens de desgaste, custam menos do que a parada não planejada de uma distribuidora ou de um restaurante em dia de evento.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-vale',
+      heading: 'Como pedir atendimento no Vale do Itajaí',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade (Brusque, Gaspar ou Blumenau), o tipo de estabelecimento, o equipamento e o sintoma ou o objetivo (manutenção programada ou conserto pontual). Para câmaras, envie a foto do controlador com a temperatura e os horários registrados.',
+        'Brusque, Gaspar e Blumenau fazem parte das cidades atendidas listadas no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço e o deslocamento a partir de Penha. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende Brusque, Gaspar e Blumenau?', answer: 'Sim. As três cidades estão entre as atendidas listadas no site da BC, a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Distribuidora em Gaspar ou Blumenau: como evitar parada da câmara?', answer: 'Com manutenção programada e registro contínuo de temperaturas: limpeza de condensadores, conferência de degelo, vedações e controladores em intervalos regulares, e troca programada dos itens de desgaste antes que falhem.' },
+    { question: 'Expositor de mercado em Brusque não mantém a temperatura no movimento. É defeito?', answer: 'Pode ser sobrecarga de uso (portas abertas, carga quente, condensador sujo) ou defeito começando. Registrar a temperatura em horário de pico e conferir vedação e condensador são os primeiros passos antes do diagnóstico técnico.' },
+    { question: 'No Vale do Itajaí o desgaste é diferente do litoral?', answer: 'Sim. No Vale pesa mais o uso contínuo o ano inteiro (horas de compressor, degelos, aberturas de porta) e menos a oxidação da maresia. Por isso o calendário preventivo por equipamento é ainda mais importante.' },
+    { question: 'A BC faz manutenção programada para comércios do Vale?', answer: 'A BC atende câmaras, expositores, beer caves, chopeiras, máquinas de gelo e ar-condicionado comercial de Brusque, Gaspar e Blumenau. O plano e a periodicidade são definidos no contato pelo WhatsApp (47) 3305-9452, conforme os equipamentos de cada estabelecimento.' },
+  ],
+  related: [
+    { to: '/refrigeracao/brusque', label: 'Refrigeração em Brusque' },
+    { to: '/refrigeracao/gaspar', label: 'Refrigeração em Gaspar' },
+    { to: '/refrigeracao/blumenau', label: 'Refrigeração em Blumenau' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+    { to: '/blog/sistema-rak-refrigeracao-industrial-penha-sc', label: 'Sistema RAK: refrigeração para supermercados e indústrias' },
+  ],
+  date: '2026-12-25',
+  waText: 'Olá! Estou no Vale do Itajaí (Brusque/Gaspar/Blumenau) e li o guia de refrigeração no site da BC Refrigeração. Podem me ajudar?',
+};
+
+export function BlogPortoBeloBombinhasPage() { return <ArticlePage data={portoBeloBombinhas} />; }
+export function BlogValeItajaiPage() { return <ArticlePage data={valeItajai} />; }
