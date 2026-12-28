@@ -55,6 +55,8 @@ export const allRoutesConfigs: RouteConfig[] = [
   { path: '/blog/refrigeracao-balneario-camboriu-itapema-sc', name: 'Refrigeração em Balneário Camboriú e Itapema', priority: 0.8, changefreq: 'monthly' },
   { path: '/blog/refrigeracao-porto-belo-bombinhas-sc', name: 'Refrigeração em Porto Belo e Bombinhas', priority: 0.8, changefreq: 'monthly' },
   { path: '/blog/refrigeracao-vale-do-itajai-brusque-gaspar-blumenau-sc', name: 'Refrigeração no Vale do Itajaí: Brusque, Gaspar e Blumenau', priority: 0.8, changefreq: 'monthly' },
+  { path: '/blog/ar-condicionado-pingando-vazando-agua-penha-sc', name: 'Ar-condicionado pingando ou vazando água em Penha', priority: 0.8, changefreq: 'monthly' },
+  { path: '/blog/refrigeracao-joinville-jaragua-do-sul-sc', name: 'Refrigeração em Joinville e Jaraguá do Sul', priority: 0.8, changefreq: 'monthly' },
   { path: '/conserto-lava-e-seca-penha-sc', name: 'Conserto de lava e seca', priority: 0.8, changefreq: 'monthly' },
   { path: '/assistencia-lava-e-seca-lg-penha', name: 'Lava e seca LG', priority: 0.8, changefreq: 'monthly' },
   { path: '/assistencia-lava-e-seca-samsung-penha', name: 'Lava e seca Samsung', priority: 0.8, changefreq: 'monthly' },

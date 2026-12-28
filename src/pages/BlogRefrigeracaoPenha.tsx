@@ -1361,3 +1361,147 @@ const valeItajai: ArticleData = {
 
 export function BlogPortoBeloBombinhasPage() { return <ArticlePage data={portoBeloBombinhas} />; }
 export function BlogValeItajaiPage() { return <ArticlePage data={valeItajai} />; }
+
+const arPingando: ArticleData = {
+  path: '/blog/ar-condicionado-pingando-vazando-agua-penha-sc',
+  title: 'Ar-condicionado pingando ou vazando água em Penha SC: causas, o que fazer e quando chamar o técnico',
+  description: 'Ar-condicionado pingando, vazando água, com cheiro ou não gelando no calor de Penha: causas frequentes, o que conferir sem abrir o aparelho, riscos de insistir e quando chamar a assistência.',
+  imagePath: '/ar-condicionado-pingando-penha.svg',
+  ogImagePath: '/og-ar-condicionado-pingando-penha.jpg',
+  imageAlt: 'Técnico conferindo o dreno de um ar-condicionado split em apartamento no litoral de Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Ar-condicionado • Penha — SC',
+  h1: 'Ar-condicionado pingando ou vazando água em Penha: o que fazer',
+  lead: 'Outras pessoas pesquisaram por ar-condicionado pingando, ar-condicionado vazando água, ar-condicionado com cheiro e ar-condicionado que não gela no calor. Este guia reúne as causas mais frequentes e o que registrar antes de chamar o técnico em Penha e região.',
+  intro: 'A BC Refrigeração atende ar-condicionado a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — instalação, conserto, limpeza e higienização. No verão, o sintoma que mais aparece é o split pingando dentro do ambiente: quase sempre é água de condensação que não está saindo pelo dreno. Este guia explica as causas prováveis, o que dá para conferir com segurança e os sinais de que é hora de desligar e chamar a assistência, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'por-que-pinga',
+      heading: 'Por que o ar-condicionado pinga ou vaza água',
+      paragraphs: [
+        'Todo split produz água ao resfriar o ar: a umidade condensa na serpentina e escorre para a bandeja, de onde sai pelo dreno. Quando essa água aparece na parede, no piso ou pingando da evaporadora, as causas frequentes são dreno entupido por limo e sujeira, bandeja suja, mangueira do dreno dobrada ou com caída errada, filtros muito sujos reduzindo a troca de calor e, nos dias de calor extremo no litoral, condensação acima do normal pelo uso contínuo.',
+        'Pingar pelo lado de fora, na condensadora, é diferente: ali o gotejamento pode ser normal conforme o modo e o modelo. O sinal de problema é água dentro do ambiente, mancha na parede, cheiro forte ao ligar ou o aparelho desligando sozinho.',
+      ],
+      list: [
+        'Dreno entupido por limo, poeira e sujeira acumulada',
+        'Bandeja de condensado suja ou trincada',
+        'Mangueira do dreno dobrada, esmagada ou sem caída',
+        'Filtros de ar muito sujos e serpentina congelando',
+        'Instalação com dreno sem o desnível correto',
+        'Uso contínuo em dias de calor e umidade altos na orla',
+      ],
+    },
+    {
+      id: 'o-que-conferir',
+      heading: 'O que conferir antes de chamar, sem abrir o aparelho',
+      paragraphs: [
+        'Desligue o aparelho se a água estiver escorrendo perto de tomada ou parte elétrica. Depois, confira o que é externo e seguro: limpe os filtros de ar removíveis com água e deixe secar à sombra, veja se a saída do dreno do lado de fora está livre e desobstruída, observe se o pingamento acontece só em dias de uso intenso ou em qualquer uso e anote há quanto tempo foi a última limpeza completa.',
+        'Não abra a evaporadora, não mexa em placa eletrônica e não use produtos químicos por conta própria: além do risco elétrico, desmontagem sem técnica costuma quebrar travas e piorar o vazamento. Foto do local do pingamento e do modelo do aparelho, enviados no primeiro contato, aceleram o diagnóstico.',
+      ],
+    },
+    {
+      id: 'cheiro-e-nao-gela',
+      heading: 'Cheiro ao ligar e ar que não gela: sintomas que andam juntos',
+      paragraphs: [
+        'Cheiro de mofo ao ligar indica sujeira e umidade acumuladas em filtros, serpentina e bandeja — a mesma sujeira que entope o dreno. Já o ar que ventila mas não gela pode envolver filtros sujos, serpentina congelada, condensadora obstruída pela maresia ou falta de gás por vazamento, e cada causa pede um procedimento diferente.',
+        'Limpeza e higienização completas resolvem a parte de sujeira, dreno e cheiro. Sintoma de não gelar com limpeza em dia, gelo na tubulação ou desligamentos repetidos pede diagnóstico técnico antes de qualquer recarga — completar gás sem achar o vazamento só adia o problema.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-ar',
+      heading: 'Como pedir atendimento em Penha e região',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe o bairro em Penha ou a cidade, a marca e a capacidade do aparelho se souber, o sintoma (pingando, vazando, cheiro, não gela) e há quanto tempo foi a última limpeza. Foto do pingamento e do modelo ajuda a equipe a separar limpeza de conserto.',
+        'Penha e as cidades da região fazem parte da área atendida listada no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Ar-condicionado pingando dentro de casa é normal?', answer: 'Não. Água dentro do ambiente indica dreno entupido, bandeja suja, mangueira dobrada ou instalação do dreno sem caída. Desligue se a água estiver perto de parte elétrica e chame a assistência pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Limpar o filtro resolve o vazamento de água do split?', answer: 'Ajuda quando o filtro muito sujo faz parte do problema, mas dreno entupido e bandeja suja pedem limpeza completa do aparelho. Se o pingamento continuar depois dos filtros limpos, é caso de assistência técnica.' },
+    { question: 'Ar-condicionado com cheiro de mofo precisa de higienização?', answer: 'Na prática, sim: o cheiro vem de sujeira e umidade em filtros, serpentina e bandeja. A higienização completa trata essas partes e também previne o entupimento do dreno que causa o vazamento.' },
+    { question: 'A BC instala, limpa e conserta ar-condicionado no Centro e na Armação, em Penha?', answer: 'Sim. A BC atende instalação, conserto, limpeza e higienização de ar-condicionado em Penha a partir da sede na Av. Antônio J. Tavares, 90, no Centro, incluindo a Armação e os demais bairros listados no site. A agenda é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Ar que não gela no calor é sempre falta de gás?', answer: 'Não. Filtros sujos, serpentina congelada, condensadora suja ou obstruída e uso acima da capacidade também derrubam o rendimento. Falta de gás por vazamento é uma das causas e pede diagnóstico antes de recarga.' },
+  ],
+  related: [
+    { to: '/servicos/ar-condicionado', label: 'Ar-condicionado: instalação, conserto e limpeza' },
+    { to: '/blog/conserto-instalacao-limpeza-ar-condicionado-penha-sc', label: 'Conserto, instalação e limpeza de ar-condicionado em Penha' },
+    { to: '/blog/refrigeracao-bairros-penha-sc-centro-armacao-praia-alegre', label: 'Refrigeração nos bairros de Penha' },
+    { to: '/blog/refrigeracao-balneario-picarras-barra-velha-sc', label: 'Refrigeração em Balneário Piçarras e Barra Velha' },
+  ],
+  date: '2026-12-28',
+  waText: 'Olá! Meu ar-condicionado está pingando/vazando em Penha e li o guia no site da BC Refrigeração. Podem me ajudar?',
+};
+
+const joinvilleJaragua: ArticleData = {
+  path: '/blog/refrigeracao-joinville-jaragua-do-sul-sc',
+  title: 'Refrigeração em Joinville e Jaraguá do Sul SC: indústria, comércio e distribuição',
+  description: 'Como a refrigeração muda em Joinville e Jaraguá do Sul: câmaras e expositores da indústria e do comércio, distribuidoras, manutenção programada e o que registrar antes de chamar o técnico.',
+  imagePath: '/refrigeracao-joinville-jaragua.svg',
+  ogImagePath: '/og-refrigeracao-joinville-jaragua.jpg',
+  imageAlt: 'Técnico conferindo o painel de uma câmara frigorífica em centro de distribuição no norte catarinense, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Norte de SC • Joinville e Jaraguá do Sul',
+  h1: 'Refrigeração em Joinville e Jaraguá do Sul: indústria e distribuição',
+  lead: 'Outras pessoas pesquisaram por refrigeração em Joinville, câmara frigorífica em Jaraguá do Sul, manutenção de expositor comercial e conserto industrial no norte de Santa Catarina. Este guia diferencia as duas cidades e o perfil de cada demanda.',
+  intro: 'Joinville e Jaraguá do Sul estão entre as cidades atendidas pela BC Refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — com perfil industrial forte: fábricas, distribuidoras, mercados, restaurantes e redes de comércio que dependem de câmaras frigoríficas, expositores, walk-in coolers e ar-condicionado de grandes ambientes o ano inteiro. Este guia diferencia as demandas das duas cidades, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'joinville-industria-comercio',
+      heading: 'Em Joinville: indústria, distribuidoras e comércio grande',
+      paragraphs: [
+        'Em Joinville, a maior cidade do estado, a demanda característica mistura indústrias, centros de distribuição, supermercados e restaurantes de grande movimento. Câmaras que trabalham 24 horas, expositores abertos o dia todo e sistemas centrais de climatização pedem manutenção programada com registro de temperaturas e histórico por equipamento — a parada não planejada aparece direto no estoque e no atendimento.',
+        'O sintoma típico é a subida lenta de temperatura percebida no controlador ou no alarme. Registrar horários, temperatura mostrada e fotos do painel, como no guia de câmara com temperatura subindo, encurta o diagnóstico quando o técnico chega.',
+      ],
+    },
+    {
+      id: 'jaragua-comercio-industria',
+      heading: 'Em Jaraguá do Sul: indústria, mercados e restaurantes',
+      paragraphs: [
+        'Em Jaraguá do Sul, indústria e comércio dividem a demanda: câmaras e expositores de mercados e açougues, cozinhas de restaurantes, máquinas de gelo e beer caves de bares, além do ar-condicionado de escritórios, lojas e ambientes industriais. O desgaste dominante é o de uso contínuo: horas de compressor, degelos, ventiladores e borrachas de vedação trabalhando sem pausa.',
+        'A resposta é calendário preventivo por equipamento: limpeza de condensadores, conferência de degelo, vedações e controladores em intervalos regulares, com troca programada dos itens de desgaste antes da falha.',
+      ],
+      list: [
+        'Câmaras frigoríficas e walk-in coolers de distribuidoras com registro de temperaturas',
+        'Expositores e freezers de mercados conferidos em horário de pico',
+        'Sistemas RAK e refrigeração central de supermercados com histórico por equipamento',
+        'Ar-condicionado de lojas, escritórios e ambientes industriais com manutenção programada',
+        'Máquinas de gelo e beer caves revisadas antes de períodos de maior movimento',
+        'Atendimento de câmara em emergência com fotos do controlador e horários anotados',
+      ],
+    },
+    {
+      id: 'norte-diferenca-litoral',
+      heading: 'Norte industrial x litoral: o que muda no desgaste',
+      paragraphs: [
+        'Diferente das cidades de veraneio da orla, em Joinville e em Jaraguá do Sul não há ciclo de abre e fecha da temporada: o equipamento trabalha o ano inteiro e a maresia pesa menos do que a fadiga de uso. Poeira de galpão, calor de ambientes industriais e aberturas constantes de porta sujam condensadores e derrubam o rendimento aos poucos, até a parada.',
+        'Por isso, no norte, quem manda é o plano de manutenção: intervalos regulares, medições registradas e revisão antes dos períodos de pico de produção e de vendas custam menos do que a emergência com estoque em risco.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-norte',
+      heading: 'Como pedir atendimento em Joinville e Jaraguá do Sul',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade, o tipo de estabelecimento, o equipamento e o sintoma ou o objetivo (manutenção programada ou conserto pontual). Para câmaras, envie a foto do controlador com a temperatura e os horários registrados.',
+        'Joinville e Jaraguá do Sul fazem parte das cidades atendidas listadas no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço e o deslocamento a partir de Penha. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende Joinville e Jaraguá do Sul?', answer: 'Sim. As duas cidades estão entre as atendidas listadas no site da BC, a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Distribuidora em Joinville: como evitar a parada da câmara?', answer: 'Com manutenção programada e registro contínuo de temperaturas: limpeza de condensadores, conferência de degelo, vedações e controladores em intervalos regulares e troca programada dos itens de desgaste.' },
+    { question: 'Em Jaraguá do Sul o desgaste é diferente do litoral?', answer: 'Sim. No norte industrial pesa mais o uso contínuo o ano inteiro e menos a maresia e o ciclo de temporada. Por isso o calendário preventivo por equipamento é ainda mais importante.' },
+    { question: 'Expositor de mercado em Joinville perde temperatura no movimento. O que registrar?', answer: 'A temperatura em horário de pico, os horários de abertura intensa de portas e fotos do controlador. Conferir vedação, condensador e carga de mercadoria são os primeiros passos do diagnóstico.' },
+    { question: 'A BC faz manutenção programada para indústrias e comércios do norte de SC?', answer: 'A BC atende câmaras, expositores, walk-in coolers, sistemas RAK, máquinas de gelo e ar-condicionado comercial e industrial de Joinville e Jaraguá do Sul. O plano e a periodicidade são definidos no contato pelo WhatsApp (47) 3305-9452.' },
+  ],
+  related: [
+    { to: '/refrigeracao/joinville', label: 'Refrigeração em Joinville' },
+    { to: '/refrigeracao/jaragua-do-sul', label: 'Refrigeração em Jaraguá do Sul' },
+    { to: '/blog/refrigeracao-vale-do-itajai-brusque-gaspar-blumenau-sc', label: 'Refrigeração no Vale do Itajaí' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+    { to: '/blog/sistema-rak-refrigeracao-industrial-penha-sc', label: 'Sistema RAK: refrigeração para supermercados e indústrias' },
+  ],
+  date: '2026-12-28',
+  waText: 'Olá! Estou em Joinville/Jaraguá do Sul e li o guia de refrigeração no site da BC Refrigeração. Podem me ajudar?',
+};
+
+export function BlogArPingandoPage() { return <ArticlePage data={arPingando} />; }
+export function BlogJoinvilleJaraguaPage() { return <ArticlePage data={joinvilleJaragua} />; }
