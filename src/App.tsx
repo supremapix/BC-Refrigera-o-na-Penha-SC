@@ -22,7 +22,7 @@ import { MaquinaSorvetePage } from './pages/MaquinaSorvetePage';
 import { ChopeirasPage } from './pages/ChopeirasPage';
 import { SistemaRakPage } from './pages/SistemaRakPage';
 import { HistoriaTransporteRefrigerado } from './pages/HistoriaTransporteRefrigerado';
-import { BlogGeladeiraNaoGelaPage, BlogManutencaoCamaraPage, BlogArCondicionadoPenhaPage, BlogContainerReeferAlarmePage, BlogLavaSecaNaoSecaPage, BlogMaquinaGeloComerciosPage, BlogGeladeiraComercialPage, BlogChopeiraBaresPage, BlogPicarrasBarraVelhaPage, BlogNavegantesItajaiPage, BlogBeerCaveWalkInPage, BlogSistemaRakPage, BlogLojaPecasPage, BlogBairrosPenhaPage, BlogCamaraTemperaturaPage, BlogBcItapemaPage, BlogPortoBeloBombinhasPage, BlogValeItajaiPage, BlogArPingandoPage, BlogJoinvilleJaraguaPage } from './pages/BlogRefrigeracaoPenha';
+import { BlogGeladeiraNaoGelaPage, BlogManutencaoCamaraPage, BlogArCondicionadoPenhaPage, BlogContainerReeferAlarmePage, BlogLavaSecaNaoSecaPage, BlogMaquinaGeloComerciosPage, BlogGeladeiraComercialPage, BlogChopeiraBaresPage, BlogPicarrasBarraVelhaPage, BlogNavegantesItajaiPage, BlogBeerCaveWalkInPage, BlogSistemaRakPage, BlogLojaPecasPage, BlogBairrosPenhaPage, BlogCamaraTemperaturaPage, BlogBcItapemaPage, BlogPortoBeloBombinhasPage, BlogValeItajaiPage, BlogArPingandoPage, BlogJoinvilleJaraguaPage, BlogMaquinaSorvetePage, BlogGrandeFloripaPage } from './pages/BlogRefrigeracaoPenha';
 import { FloatingUtilities } from './components/FloatingUtilities';
 
 // Simple helper to scroll to top on every navigation transition
@@ -81,6 +81,8 @@ export function AppContent() {
               <Route path="/blog/refrigeracao-vale-do-itajai-brusque-gaspar-blumenau-sc" element={<BlogValeItajaiPage />} />
               <Route path="/blog/ar-condicionado-pingando-vazando-agua-penha-sc" element={<BlogArPingandoPage />} />
               <Route path="/blog/refrigeracao-joinville-jaragua-do-sul-sc" element={<BlogJoinvilleJaraguaPage />} />
+              <Route path="/blog/maquina-de-sorvete-sorveterias-penha-sc-temporada" element={<BlogMaquinaSorvetePage />} />
+              <Route path="/blog/refrigeracao-florianopolis-sao-jose-palhoca-sc" element={<BlogGrandeFloripaPage />} />
               {/* Refrigeração Comercial e Industrial Routes */}
               <Route path="/maquina-de-gelo-comercial-industrial" element={<MaquinaGeloPage />} />
               <Route path="/maquina-de-gelo-comercial-industrial/" element={<MaquinaGeloPage />} />

@@ -1505,3 +1505,147 @@ const joinvilleJaragua: ArticleData = {
 
 export function BlogArPingandoPage() { return <ArticlePage data={arPingando} />; }
 export function BlogJoinvilleJaraguaPage() { return <ArticlePage data={joinvilleJaragua} />; }
+
+const maquinaSorvete: ArticleData = {
+  path: '/blog/maquina-de-sorvete-sorveterias-penha-sc-temporada',
+  title: 'Máquina de sorvete para sorveterias em Penha SC: conserto, manutenção e preparo para a temporada',
+  description: 'Máquina de sorvete mole ou dura em Penha: sorvete saindo mole, máquina que não congela, barulho e vazamento — causas frequentes, o que registrar, higienização e quando chamar a assistência antes da temporada.',
+  imagePath: '/maquina-de-sorvete-sorveterias-penha.svg',
+  ogImagePath: '/og-maquina-de-sorvete-sorveterias-penha.jpg',
+  imageAlt: 'Técnico fazendo manutenção em máquina de sorvete comercial dentro de uma sorveteria beira-mar em Penha, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Máquina de sorvete • Penha — SC',
+  h1: 'Máquina de sorvete em Penha: conserto e preparo para a temporada',
+  lead: 'Outras pessoas pesquisaram por conserto de máquina de sorvete, máquina de sorvete que não congela, sorvete saindo mole e manutenção de máquina de sorvete para sorveterias. Este guia reúne os sintomas mais frequentes e o que registrar antes de chamar o técnico em Penha e região.',
+  intro: 'A BC Refrigeração atende máquinas de sorvete comerciais e industriais a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — o serviço está listado no site, na página de máquina de sorvete comercial e industrial. Na temporada, a sorveteria não pode parar no meio do movimento: este guia explica as causas prováveis de cada sintoma, o que dá para conferir com segurança e por que a revisão antes do verão evita a emergência, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'sintomas-maquina-sorvete',
+      heading: 'Sintomas mais comuns: sorvete mole, não congela, barulho e vazamento',
+      paragraphs: [
+        'Sorvete saindo mole ou perdendo o ponto ao longo do dia costuma indicar condensador sujo, ventilação do ambiente insuficiente, mistura fora da proporção indicada pelo fabricante ou desgaste do sistema de refrigeração. Máquina que demora cada vez mais para atingir o ponto entre uma produção e outra segue a mesma lógica: o frio rende menos do que o movimento pede.',
+        'Barulho diferente do habitual, vibração, vazamento de mistura pelas vedações e desligamentos repetidos são sinais de desgaste mecânico ou elétrico. Continuar produzindo com esses sintomas costuma transformar um reparo pontual em parada completa — justamente no período de maior venda.',
+      ],
+      list: [
+        'Sorvete saindo mole ou perdendo consistência no meio do movimento',
+        'Máquina que não congela ou demora muito entre produções',
+        'Condensador sujo e ambiente quente sem ventilação adequada',
+        'Vazamento de mistura por vedações e anéis desgastados',
+        'Barulho, vibração ou desligamentos repetidos',
+        'Mistura fora da proporção ou calda vencida afetando o ponto',
+      ],
+    },
+    {
+      id: 'o-que-registrar-sorvete',
+      heading: 'O que registrar antes de chamar, sem desmontar a máquina',
+      paragraphs: [
+        'Anote a marca e o modelo da máquina, o sintoma exato (mole, não congela, barulho, vazamento), há quanto tempo ele aparece e se piora nos horários de pico. Confira o que é externo e seguro: limpeza do condensador aparente, espaço livre para ventilação ao redor do equipamento e a proporção da mistura conforme o fabricante.',
+        'Não abra o circuito de refrigeração nem mexa em placa eletrônica por conta própria. Foto do painel, do modelo e do ponto do vazamento, enviados no primeiro contato pelo WhatsApp, ajudam a equipe a separar higienização e ajuste de um conserto com peça.',
+      ],
+    },
+    {
+      id: 'higienizacao-revisao-temporada',
+      heading: 'Higienização e revisão antes da temporada em Penha',
+      paragraphs: [
+        'Máquina de sorvete trabalha com alimento: a higienização completa das partes que tocam a mistura faz parte da manutenção, não é opcional. Vedações, anéis e peças de desgaste têm vida útil e a troca programada na revisão evita o vazamento no meio do movimento.',
+        'Em Penha e nas cidades da orla, a revisão faz mais sentido antes da alta temporada: condensador limpo, ventiladores conferidos, ponto de congelamento testado com a mistura real da casa e vedações trocadas preventivamente. Sorveteria que revisa em período calmo não disputa agenda de emergência em janeiro.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-sorvete',
+      heading: 'Como pedir atendimento em Penha e região',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe o bairro em Penha ou a cidade, a marca e o modelo da máquina, o sintoma e se é revisão programada ou parada no movimento. Foto do painel e do modelo acelera o diagnóstico.',
+        'Penha e as cidades da região fazem parte da área atendida listada no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Por que o sorvete sai mole da máquina mesmo com a mistura certa?', answer: 'As causas frequentes são condensador sujo, ventilação insuficiente do ambiente, desgaste do sistema de refrigeração ou ponto de congelamento desregulado. Se o sintoma piora no pico de movimento, vale registrar horários e chamar a assistência pelo WhatsApp (47) 3305-9452.' },
+    { question: 'A BC conserta máquina de sorvete de sorveterias no Centro e na Armação, em Penha?', answer: 'Sim. A BC atende máquinas de sorvete comerciais e industriais em Penha a partir da sede na Av. Antônio J. Tavares, 90, no Centro, incluindo a Armação e os demais bairros listados no site. A agenda é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'De quanto em quanto tempo a máquina de sorvete precisa de higienização e revisão?', answer: 'A higienização das partes que tocam a mistura segue a rotina de uso da sorveteria e as orientações do fabricante. A revisão completa — condensador, ventiladores, vedações e ponto de congelamento — rende mais antes da alta temporada, em período de movimento menor.' },
+    { question: 'Vazamento de mistura é só trocar a vedação?', answer: 'Muitas vezes o vazamento vem de vedações e anéis desgastados, cuja troca programada faz parte da revisão. Mas vazamento acompanhado de barulho, vibração ou perda de frio pede diagnóstico completo antes de trocar qualquer peça.' },
+    { question: 'Máquina de sorvete parada no meio da temporada tem atendimento de emergência?', answer: 'A BC atende emergências de refrigeração via WhatsApp, conforme a agenda e o tipo de serviço. Envie modelo, sintoma e foto do painel pelo WhatsApp (47) 3305-9452 para a equipe avaliar o caso.' },
+  ],
+  related: [
+    { to: '/maquina-de-sorvete-comercial-industrial', label: 'Máquina de sorvete comercial e industrial: conserto e manutenção' },
+    { to: '/blog/maquina-de-gelo-comercios-penha-sc-temporada', label: 'Máquina de gelo para comércios em Penha na temporada' },
+    { to: '/blog/chopeira-nao-gela-bares-penha-sc-temporada', label: 'Chopeira que não gela: bares e restaurantes na temporada' },
+    { to: '/blog/refrigeracao-bairros-penha-sc-centro-armacao-praia-alegre', label: 'Refrigeração nos bairros de Penha' },
+  ],
+  date: '2026-12-30',
+  waText: 'Olá! Tenho uma sorveteria em Penha e li o guia de máquina de sorvete no site da BC Refrigeração. Podem me ajudar?',
+};
+
+const grandeFloripa: ArticleData = {
+  path: '/blog/refrigeracao-florianopolis-sao-jose-palhoca-sc',
+  title: 'Refrigeração em Florianópolis, São José e Palhoça SC: comércio, distribuição e condomínios',
+  description: 'Como a refrigeração muda na Grande Florianópolis: câmaras e expositores de mercados e distribuidoras em São José e Palhoça, hotéis e condomínios em Florianópolis, manutenção programada e o que registrar antes de chamar o técnico.',
+  imagePath: '/refrigeracao-grande-florianopolis.svg',
+  ogImagePath: '/og-refrigeracao-grande-florianopolis.jpg',
+  imageAlt: 'Técnico conferindo o painel de uma câmara frigorífica em centro de distribuição na Grande Florianópolis, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Grande Florianópolis • Florianópolis, São José e Palhoça',
+  h1: 'Refrigeração em Florianópolis, São José e Palhoça: comércio e distribuição',
+  lead: 'Outras pessoas pesquisaram por refrigeração em Florianópolis, câmara frigorífica em São José, manutenção de expositor comercial na Palhoça e conserto de refrigeração comercial na Grande Florianópolis. Este guia diferencia as três cidades e o perfil de cada demanda.',
+  intro: 'Florianópolis, São José e Palhoça estão entre as cidades atendidas pela BC Refrigeração a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — a Grande Florianópolis concentra mercados, distribuidoras, hotéis, condomínios e restaurantes que dependem de câmaras frigoríficas, expositores, walk-in coolers, máquinas de gelo e ar-condicionado comercial o ano inteiro, com pico forte na temporada de verão. Este guia diferencia as demandas das três cidades, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'sao-jose-palhoca-distribuicao',
+      heading: 'Em São José e na Palhoça: distribuidoras, mercados e logística',
+      paragraphs: [
+        'São José e Palhoça concentram centros de distribuição, atacados, mercados e indústrias ao longo dos eixos rodoviários da Grande Florianópolis. Câmaras que trabalham 24 horas, expositores abertos o dia todo e docas com abertura constante de portas pedem manutenção programada com registro de temperaturas e histórico por equipamento — a parada não planejada aparece direto no estoque.',
+        'O sintoma típico é a subida lenta de temperatura percebida no controlador ou no alarme. Registrar horários, temperatura mostrada e fotos do painel, como no guia de câmara com temperatura subindo, encurta o diagnóstico quando o técnico chega.',
+      ],
+      list: [
+        'Câmaras frigoríficas e walk-in coolers de distribuidoras com registro de temperaturas',
+        'Expositores e freezers de mercados e atacados conferidos em horário de pico',
+        'Sistemas RAK e refrigeração central de supermercados com histórico por equipamento',
+        'Máquinas de gelo e beer caves de bares e restaurantes revisadas antes da temporada',
+        'Ar-condicionado de lojas, escritórios e galpões com manutenção programada',
+        'Atendimento de câmara em emergência com fotos do controlador e horários anotados',
+      ],
+    },
+    {
+      id: 'florianopolis-hoteis-condominios',
+      heading: 'Em Florianópolis: hotéis, condomínios e restaurantes da ilha e do continente',
+      paragraphs: [
+        'Em Florianópolis, a demanda característica mistura hotéis e pousadas, condomínios residenciais e comerciais, restaurantes e mercados de bairro — na ilha e na parte continental. Na temporada, ocupação cheia e calor elevam o uso de câmaras, expositores, máquinas de gelo e ar-condicionado ao limite, e a maresia acelera a corrosão de condensadoras e componentes externos.',
+        'A resposta é revisar antes do pico: limpeza de condensadores, conferência de vedações, degelo e controladores, e teste de rendimento dos equipamentos que sustentam a operação de verão. Condomínios e hotéis que programam a revisão fora da alta evitam a emergência com hóspede na casa.',
+      ],
+    },
+    {
+      id: 'grande-floripa-diferenca',
+      heading: 'Grande Florianópolis x litoral norte: o que muda no desgaste',
+      paragraphs: [
+        'Comparada às cidades de veraneio atendidas a partir de Penha, a Grande Florianópolis tem operação grande o ano inteiro: o desgaste dominante é o de uso contínuo — horas de compressor, degelos, ventiladores e borrachas trabalhando sem pausa — somado à maresia nas áreas próximas ao mar. Poeira de galpão e calor de ambientes industriais sujam condensadores e derrubam o rendimento aos poucos, até a parada.',
+        'Por isso, quem manda é o plano de manutenção: intervalos regulares, medições registradas e revisão antes dos períodos de pico de vendas e de turismo custam menos do que a emergência com estoque ou hospedagem em risco.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-floripa',
+      heading: 'Como pedir atendimento em Florianópolis, São José e Palhoça',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade, o tipo de estabelecimento, o equipamento e o sintoma ou o objetivo (manutenção programada ou conserto pontual). Para câmaras, envie a foto do controlador com a temperatura e os horários registrados.',
+        'Florianópolis, São José e Palhoça fazem parte das cidades atendidas listadas no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço e o deslocamento a partir de Penha. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'A BC Refrigeração atende Florianópolis, São José e Palhoça?', answer: 'Sim. As três cidades estão entre as atendidas listadas no site da BC, a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha. A agenda para cada endereço é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Distribuidora em São José: como evitar a parada da câmara frigorífica?', answer: 'Com manutenção programada e registro contínuo de temperaturas: limpeza de condensadores, conferência de degelo, vedações e controladores em intervalos regulares e troca programada dos itens de desgaste.' },
+    { question: 'Hotel em Florianópolis deve revisar a refrigeração antes da temporada?', answer: 'Sim. Ocupação cheia e calor levam câmaras, expositores, máquinas de gelo e ar-condicionado ao limite no verão. Revisar condensadores, vedações e controladores antes do pico evita emergência com hóspede na casa.' },
+    { question: 'Expositor de mercado na Palhoça perde temperatura no movimento. O que registrar?', answer: 'A temperatura em horário de pico, os horários de abertura intensa de portas e fotos do controlador. Conferir vedação, condensador e carga de mercadoria são os primeiros passos do diagnóstico.' },
+    { question: 'A BC faz manutenção programada para comércios da Grande Florianópolis?', answer: 'A BC atende câmaras, expositores, walk-in coolers, sistemas RAK, máquinas de gelo e ar-condicionado comercial de Florianópolis, São José e Palhoça. O plano e a periodicidade são definidos no contato pelo WhatsApp (47) 3305-9452.' },
+  ],
+  related: [
+    { to: '/refrigeracao/florianopolis', label: 'Refrigeração em Florianópolis' },
+    { to: '/refrigeracao/sao-jose', label: 'Refrigeração em São José' },
+    { to: '/refrigeracao/palhoca', label: 'Refrigeração em Palhoça' },
+    { to: '/blog/refrigeracao-joinville-jaragua-do-sul-sc', label: 'Refrigeração em Joinville e Jaraguá do Sul' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+  ],
+  date: '2026-12-30',
+  waText: 'Olá! Estou na Grande Florianópolis e li o guia de refrigeração no site da BC Refrigeração. Podem me ajudar?',
+};
+
+export function BlogMaquinaSorvetePage() { return <ArticlePage data={maquinaSorvete} />; }
+export function BlogGrandeFloripaPage() { return <ArticlePage data={grandeFloripa} />; }
