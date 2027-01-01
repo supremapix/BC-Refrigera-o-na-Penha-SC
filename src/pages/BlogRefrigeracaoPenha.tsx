@@ -1649,3 +1649,146 @@ const grandeFloripa: ArticleData = {
 
 export function BlogMaquinaSorvetePage() { return <ArticlePage data={maquinaSorvete} />; }
 export function BlogGrandeFloripaPage() { return <ArticlePage data={grandeFloripa} />; }
+
+const chiller: ArticleData = {
+  path: '/blog/chiller-industrias-clinicas-penha-sc-manutencao',
+  title: 'Chiller em Penha SC: manutenção e conserto para indústrias, clínicas e processos',
+  description: 'Chiller que não mantém a temperatura, alarme de fluxo, bomba e condensador: causas frequentes, o que registrar no painel, manutenção programada para indústrias e clínicas em Penha e região e quando chamar a assistência.',
+  imagePath: '/chiller-industrias-clinicas-penha.svg',
+  ogImagePath: '/og-chiller-industrias-clinicas-penha.jpg',
+  imageAlt: 'Técnico conferindo manômetros e painel de um chiller industrial em planta industrial, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Chiller • Penha — SC',
+  h1: 'Chiller em Penha: manutenção para indústrias e clínicas',
+  lead: 'Outras pessoas pesquisaram por manutenção de chiller, chiller que não gela, conserto de chiller industrial e chiller para clínica e laboratório. Este guia reúne os sintomas mais frequentes, o que registrar no painel e por que a manutenção programada evita a parada do processo em Penha e região.',
+  intro: 'A BC Refrigeração atende chillers a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — o serviço está listado no site, na página de chiller. Indústrias, clínicas, laboratórios e processos que dependem de água gelada não podem esperar o equipamento parar: este guia explica as causas prováveis de cada sintoma, o que dá para conferir com segurança e como pedir atendimento, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'sintomas-chiller',
+      heading: 'Sintomas mais comuns: não mantém temperatura, alarme e desligamento',
+      paragraphs: [
+        'Chiller que demora para atingir o setpoint ou perde temperatura ao longo do turno costuma indicar condensador sujo, baixo fluxo de água, bomba com desgaste, ventiladores com rendimento reduzido ou carga térmica maior do que a prevista. Alarmes repetidos de pressão, fluxo ou temperatura são o equipamento pedindo diagnóstico — insistir no reset transforma o aviso em parada completa.',
+        'Desligamentos em horários de pico, ruído diferente nas bombas e aumento do consumo de energia completam o quadro típico. Registrar a sequência dos alarmes, com horário e código mostrado no painel, é a informação que mais encurta o diagnóstico.',
+      ],
+      list: [
+        'Água gelada que não atinge ou não mantém o setpoint',
+        'Alarmes de fluxo, pressão ou temperatura com reset repetido',
+        'Bomba circuladora com ruído, vibração ou vazamento',
+        'Condensador sujo e ventiladores com rendimento reduzido',
+        'Desligamentos nos horários de maior carga térmica',
+        'Consumo de energia subindo sem aumento da produção',
+      ],
+    },
+    {
+      id: 'o-que-registrar-chiller',
+      heading: 'O que registrar antes de chamar, sem abrir o equipamento',
+      paragraphs: [
+        'Anote marca e modelo do chiller, o código e a descrição de cada alarme, os horários em que aparecem, a temperatura de saída da água gelada e se o sintoma piora com o calor do dia ou com a produção em ritmo cheio. Foto do painel e da placa de identificação, enviadas no primeiro contato pelo WhatsApp, ajudam a equipe a separar limpeza e ajuste de um conserto com peça.',
+        'Não abra o circuito de refrigeração, não force o funcionamento com alarme ativo e não altere parâmetros do controlador sem orientação. Em clínicas e laboratórios, registre também o que o processo afetado exige de temperatura, para a equipe priorizar o atendimento com a informação certa.',
+      ],
+    },
+    {
+      id: 'manutencao-programada-chiller',
+      heading: 'Manutenção programada: o que a revisão de chiller confere',
+      paragraphs: [
+        'A revisão programada confere limpeza do condensador, ventiladores, bomba e circuito de água, conexões elétricas, pressões de trabalho e o registro das temperaturas em carga real. Itens de desgaste identificados cedo entram na agenda da empresa, em janela combinada, em vez de virarem emergência no meio do turno.',
+        'Em Penha e nas cidades da região, indústrias e clínicas que mantêm histórico por equipamento — alarmes, medições e trocas já feitas — decidem melhor quando reparar e quando planejar a troca, e reduzem a parada não programada que trava produção, exame ou atendimento.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-chiller',
+      heading: 'Como pedir atendimento em Penha e região',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe a cidade, o tipo de instalação (indústria, clínica, laboratório ou processo), marca e modelo do chiller, o alarme ou sintoma e se é manutenção programada ou parada em andamento. Foto do painel e da placa do equipamento acelera o diagnóstico.',
+        'Penha e as cidades da região fazem parte da área atendida listada no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Por que o chiller não mantém a temperatura da água gelada?', answer: 'As causas frequentes são condensador sujo, baixo fluxo de água, bomba com desgaste, ventiladores com rendimento reduzido ou carga térmica acima da prevista. Registrar setpoint, temperatura real e horários ajuda o diagnóstico pelo WhatsApp (47) 3305-9452.' },
+    { question: 'A BC faz manutenção de chiller para indústrias e clínicas no Centro de Penha?', answer: 'Sim. A BC atende chillers em Penha a partir da sede na Av. Antônio J. Tavares, 90, no Centro, e nas cidades da região listadas no site. A agenda é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Alarme de fluxo no chiller: posso continuar resetando?', answer: 'Não é o recomendado. Alarme repetido indica causa ativa — fluxo baixo, bomba, sensor ou circuito de água — e insistir no reset pode transformar o aviso em parada completa. Anote o código do alarme e os horários e chame a assistência.' },
+    { question: 'De quanto em quanto tempo o chiller precisa de revisão?', answer: 'A periodicidade depende do regime de uso e do ambiente, conforme o fabricante. Quem trabalha em turno contínuo ou em ambiente com poeira e calor rende mais com intervalos regulares de limpeza de condensador, conferência de bomba, ventiladores e registro de temperaturas.' },
+    { question: 'Chiller parado travando a produção tem atendimento de emergência?', answer: 'A BC atende emergências de refrigeração via WhatsApp, conforme a agenda e o tipo de serviço. Envie modelo, alarme e foto do painel pelo WhatsApp (47) 3305-9452 para a equipe avaliar o caso.' },
+  ],
+  related: [
+    { to: '/servicos/chiller', label: 'Chiller: conserto e manutenção' },
+    { to: '/blog/sistema-rak-refrigeracao-industrial-penha-sc', label: 'Sistema RAK: refrigeração central para supermercados e indústrias' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+    { to: '/blog/refrigeracao-navegantes-itajai-sc-porto-aeroporto', label: 'Refrigeração em Navegantes e Itajaí' },
+  ],
+  date: '2027-01-01',
+  waText: 'Olá! Tenho um chiller em Penha e li o guia de manutenção de chiller no site da BC Refrigeração. Podem me ajudar?',
+};
+
+const freezerComercial: ArticleData = {
+  path: '/blog/freezer-congelador-comercial-nao-congela-penha-sc',
+  title: 'Freezer e congelador comercial que não congela em Penha SC: causas e o que fazer',
+  description: 'Freezer comercial que não congela, forma gelo demais, esquenta por fora ou desliga sozinho: causas frequentes em mercados, restaurantes e sorveterias de Penha, o que registrar e quando chamar a assistência antes de perder o estoque.',
+  imagePath: '/freezer-comercial-nao-congela-penha.svg',
+  ogImagePath: '/og-freezer-comercial-nao-congela-penha.jpg',
+  imageAlt: 'Técnico conferindo com termômetro um freezer comercial de porta de vidro cheio de congelados em mercado, com logo, telefone e endereço da BC Refrigeração no rodapé da imagem.',
+  eyebrow: 'Freezer comercial • Penha — SC',
+  h1: 'Freezer comercial que não congela em Penha: causas e o que fazer',
+  lead: 'Outras pessoas pesquisaram por freezer comercial que não congela, congelador de mercado perdendo temperatura, freezer formando gelo demais e conserto de freezer para restaurante e sorveteria. Este guia reúne as causas mais frequentes e o que registrar antes de chamar o técnico em Penha e região.',
+  intro: 'A BC Refrigeração atende freezers e congeladores comerciais a partir da sede na Av. Antônio J. Tavares, 90, no Centro de Penha — o atendimento a geladeiras e equipamentos comerciais está listado no site. Quando o freezer perde temperatura, o risco é o estoque inteiro do mercado, do restaurante ou da sorveteria: este guia explica o que conferir com segurança, o que anotar e quando a chamada vira emergência, sem promessas de preço ou prazo nesta página.',
+  sections: [
+    {
+      id: 'sintomas-freezer',
+      heading: 'Sintomas mais comuns: não congela, gelo demais e temperatura sobindo',
+      paragraphs: [
+        'Freezer que mantém os produtos moles, demora para recuperar a temperatura depois da abertura das portas ou forma uma camada grossa de gelo no evaporador costuma sofrer com vedação de porta desgastada, condensador sujo, degelo falhando ou ventilador interno com problema. Na temporada, com abre e fecha constante e ambiente quente, qualquer um desses itens derruba o rendimento.',
+        'Aquecimento excessivo nas laterais, compressor que não desliga, desligamentos repetidos e poça de água sob o equipamento são sinais de que o sistema trabalha forçado. Continuar vendendo com o produto fora da temperatura indicada coloca o estoque — e o cliente do comércio — em risco.',
+      ],
+      list: [
+        'Produtos moles ou freezer que não atinge a temperatura de conservação',
+        'Camada grossa de gelo no evaporador ou nas paredes internas',
+        'Vedação de porta ressecada, rasgada ou que não fecha por completo',
+        'Condensador sujo e grade de ventilação bloqueada por caixas',
+        'Compressor ligado sem pausa ou desligando em seguida',
+        'Água sob o equipamento ou dreno de degelo entupido',
+      ],
+    },
+    {
+      id: 'o-que-conferir-freezer',
+      heading: 'O que conferir e registrar antes de chamar, sem desmontar',
+      paragraphs: [
+        'Confira o que é externo e seguro: porta fechando por completo, vedação íntegra, espaço livre para ventilação ao redor e nada bloqueando a saída de ar interna com excesso de mercadoria. Meça a temperatura com termômetro simples dentro do freezer e anote o valor e o horário — no pico de movimento e fora dele.',
+        'Anote marca, modelo, sintoma exato e desde quando ele aparece. Não force o degelo com objeto pontiagudo, não abra o circuito de refrigeração e, se houver risco para o estoque, transfira os produtos mais sensíveis para outro equipamento frio enquanto aguarda o atendimento.',
+      ],
+    },
+    {
+      id: 'mercados-restaurantes-sorveterias',
+      heading: 'Mercados, restaurantes e sorveterias em Penha: o uso muda o desgaste',
+      paragraphs: [
+        'No Centro, na Armação e nos demais bairros de Penha, o freezer de mercado e de mercearia abre dezenas de vezes por dia na temporada, o de restaurante trabalha junto do calor da cozinha e o de sorveteria sustenta produto que denuncia qualquer variação de temperatura na textura. Cada perfil pede atenção a um ponto: vedação e degelo no mercado, condensador e ventilação no restaurante, estabilidade de temperatura na sorveteria.',
+        'A revisão antes do pico de movimento — limpeza de condensador, teste de degelo, conferência de vedação e medição registrada de temperatura — é o que separa a manutenção programada da emergência com o freezer cheio em janeiro.',
+      ],
+    },
+    {
+      id: 'como-pedir-atendimento-freezer',
+      heading: 'Como pedir atendimento em Penha e região',
+      paragraphs: [
+        'O pedido começa pelo WhatsApp (47) 3305-9452: informe o bairro em Penha ou a cidade, o tipo de comércio, marca e modelo do freezer, a temperatura medida e o sintoma. Foto da placa do equipamento e da vedação da porta acelera o diagnóstico.',
+        'Penha e as cidades da região fazem parte da área atendida listada no site da BC, e a agenda para cada endereço é confirmada diretamente no contato, conforme o tipo de serviço. Disponibilidade, condições de orçamento e garantia são confirmadas pela equipe para cada caso — esta página não publica preços nem prazos.',
+      ],
+    },
+  ],
+  faqs: [
+    { question: 'Por que o freezer comercial não congela mesmo com o motor ligado?', answer: 'As causas frequentes são vedação de porta desgastada, condensador sujo, degelo falhando, ventilador interno com problema ou excesso de mercadoria bloqueando a circulação de ar. Medir e anotar a temperatura interna ajuda o diagnóstico pelo WhatsApp (47) 3305-9452.' },
+    { question: 'A BC conserta freezer de mercado e restaurante no Centro e na Armação, em Penha?', answer: 'Sim. A BC atende freezers e congeladores comerciais em Penha a partir da sede na Av. Antônio J. Tavares, 90, no Centro, incluindo a Armação e os demais bairros listados no site. A agenda é confirmada pelo WhatsApp (47) 3305-9452.' },
+    { question: 'Freezer formando gelo demais é normal?', answer: 'Uma camada fina pode aparecer com o uso, mas gelo grosso no evaporador ou nas paredes indica degelo falhando ou entrada constante de ar úmido por vedação ruim. O gelo isola a troca de frio e faz o compressor trabalhar sem pausa.' },
+    { question: 'Posso continuar vendendo com o freezer acima da temperatura?', answer: 'Produto congelado fora da temperatura indicada pelo fabricante perde qualidade e pode ficar impróprio para venda. Transfira os itens mais sensíveis para outro equipamento frio e chame a assistência com a temperatura medida e os horários anotados.' },
+    { question: 'Freezer parado com estoque dentro tem atendimento de emergência?', answer: 'A BC atende emergências de refrigeração via WhatsApp, conforme a agenda e o tipo de serviço. Envie modelo, sintoma e a temperatura medida pelo WhatsApp (47) 3305-9452 para a equipe avaliar o caso.' },
+  ],
+  related: [
+    { to: '/servicos/conserto-geladeiras', label: 'Conserto de geladeiras e equipamentos de refrigeração' },
+    { to: '/blog/geladeira-comercial-expositor-mercados-penha-sc', label: 'Geladeira comercial e expositor para mercados em Penha' },
+    { to: '/blog/camara-frigorifica-temperatura-subindo-penha-sc-o-que-verificar', label: 'Câmara frigorífica com temperatura subindo: o que verificar' },
+    { to: '/blog/refrigeracao-bairros-penha-sc-centro-armacao-praia-alegre', label: 'Refrigeração nos bairros de Penha' },
+  ],
+  date: '2027-01-01',
+  waText: 'Olá! Meu freezer comercial não está congelando em Penha e li o guia no site da BC Refrigeração. Podem me ajudar?',
+};
+
+export function BlogChillerPage() { return <ArticlePage data={chiller} />; }
+export function BlogFreezerComercialPage() { return <ArticlePage data={freezerComercial} />; }
